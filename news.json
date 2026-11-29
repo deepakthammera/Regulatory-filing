@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T15:29:46.219Z",
+  "generated": "2026-11-29T15:31:50.067Z",
   "sources": [
     "FDA",
     "EMA",
@@ -22,7 +22,7 @@
     "Deals / Business",
     "General"
   ],
-  "count": 157,
+  "count": 156,
   "items": [
     {
       "source": "EMA",
@@ -47,7 +47,7 @@
       "tier": "regulator",
       "title": "Medical Devices; Radiology Devices; Classification of the Post-Ablation Tissue Response Prediction Software",
       "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction",
-      "date": "2026-11-28T15:29:43.940Z",
+      "date": "2026-11-29T15:31:45.035Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -56,7 +56,7 @@
       "tier": "regulator",
       "title": "Medical Devices; Gastroenterology-Urology Devices; Classification of the Gastrointestinal Capsule Endoscopy Analysis Software Device",
       "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule",
-      "date": "2026-11-28T15:29:43.940Z",
+      "date": "2026-11-29T15:31:45.035Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -65,7 +65,16 @@
       "tier": "regulator",
       "title": "Global Blood Therapeutics; Withdrawal of Approval of New Drug Application for OXBRYTA (Voxelotor) Tablets, 300 Milligrams and 500 Milligrams and OXBRYTA (Voxelotor) Tablet, for Suspension, 300 Milligrams",
       "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor",
-      "date": "2026-11-28T15:29:43.940Z",
+      "date": "2026-11-29T15:31:45.035Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Pharmacoepidemiology & Drug Safety",
+      "tier": "journal",
+      "title": "Pharmacological Treatment Patterns in Patients With Atopic Dermatitis: A Nationwide Cohort Study",
+      "link": "https://doi.org/10.1002/pds.70550",
+      "date": "2026-11-28T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
     },
@@ -256,6 +265,15 @@
       "link": "https://www.federalregister.gov/documents/2026/11/25/2026-24015/over-the-counter-monograph-order-requests-format-and-content-guidance-for-industry-availability",
       "date": "2026-11-25T00:00:00.000Z",
       "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Fierce Pharma",
+      "tier": "industry",
+      "title": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
+      "link": "https://www.fiercepharma.com/marketing/flu-season-full-swing-vaccine-makers-gsk-csl-sequiris-and-sanofi-take-shot-boosting-us",
+      "date": "2026-11-25T00:00:00.000Z",
+      "category": "General",
       "priority": false
     },
     {
@@ -751,15 +769,6 @@
       "link": "https://www.fiercepharma.com/pharma/breckenridge-recalls-one-lot-beta-blockers-after-suspected-metal-contamination",
       "date": "2026-11-23T00:00:00.000Z",
       "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Fierce Pharma",
-      "tier": "industry",
-      "title": "Novartis girds $5B Leqvio sales forecast with early look at cardiovascular disease ph. 3 data",
-      "link": "https://www.fiercepharma.com/pharma/novartis-girds-5b-leqvio-sales-forecast-early-look-cardiovascular-disease-ph-3",
-      "date": "2026-11-23T00:00:00.000Z",
-      "category": "General",
       "priority": false
     },
     {
@@ -1303,30 +1312,12 @@
       "priority": false
     },
     {
-      "source": "Pharmacoepidemiology & Drug Safety",
-      "tier": "journal",
-      "title": "Index",
-      "link": "https://doi.org/10.1002/pds.70512",
-      "date": "2026-11-02T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
       "source": "Drug Safety",
       "tier": "journal",
       "title": "Understanding the Relationship between Causality Assessment and Drug Labeling Practices: An Evaluation of US Regulations and FDA Policy Documents",
       "link": "https://doi.org/10.1007/s40264-026-01710-5",
       "date": "2026-10-30T00:00:00.000Z",
       "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "EMA",
-      "tier": "regulator",
-      "title": "EMA closed on All Souls' Day, 2 November",
-      "link": "https://www.ema.europa.eu/en/news/ema-closed-all-souls-day-2-november",
-      "date": "2026-10-29T12:30:00.000Z",
-      "category": "Regulatory / Policy",
       "priority": false
     },
     {
