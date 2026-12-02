@@ -41,6 +41,9 @@ Each area combines reference content, worked examples, interactive decision help
 
 ## What's new
 
+### December 2026
+- **PV Updates & News: GVP Modules III and IX (Rev 2).** New section on the revised EU Good Pharmacovigilance Practices modules: Module III (inspections, in force 10 Sep 2026), which can now reach subcontractors, and Module IX (signal management, in force 26 Nov 2026), which ends continuous EudraVigilance monitoring and standalone signal notifications by MAHs. The regulatory radar and the PV guides (GVP table, signal-management and PSMF notes) were updated to match.
+
 ### November 2026
 - **Side menu on phones and tablets.** The menu no longer sits at the top of every page: tap **☰ Menu** (top left) to slide it in from the side; choosing a page, tapping outside it or pressing Escape closes it. On desktop the sidebar stays as before.
 - **Three new daily news sources:** **Federal Register (FDA)** (FDA guidances, notices, proposed and final rules the day they are published; routine paperwork notices are filtered out), **FDA Law Blog** (expert commentary on FDA law and enforcement), and **Fierce Biotech**, plus two more pharmacovigilance journals: **Pharmacoepidemiology and Drug Safety** and **Therapeutic Advances in Drug Safety** (new articles via Crossref). Headlines that appear under two sources are now shown once.
