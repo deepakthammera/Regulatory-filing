@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T15:36:30.262Z",
+  "generated": "2026-12-06T15:38:28.996Z",
   "sources": [
     "FDA",
     "EMA",
@@ -38,7 +38,7 @@
       "tier": "regulator",
       "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
       "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for",
-      "date": "2026-12-05T15:36:22.189Z",
+      "date": "2026-12-06T15:38:25.257Z",
       "category": "Safety / PV",
       "priority": false
     },
@@ -47,8 +47,17 @@
       "tier": "regulator",
       "title": "Donald Nchamukong: Final Debarment Order",
       "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order",
-      "date": "2026-12-05T15:36:22.189Z",
+      "date": "2026-12-06T15:38:25.257Z",
       "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Fierce Biotech",
+      "tier": "industry",
+      "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+      "link": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+      "date": "2026-12-06T00:00:00.000Z",
+      "category": "General",
       "priority": false
     },
     {
@@ -610,15 +619,6 @@
       "priority": false
     },
     {
-      "source": "Fierce Biotech",
-      "tier": "industry",
-      "title": "VDyne picks up $167M to boost valve replacement tech",
-      "link": "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech",
-      "date": "2026-12-03T00:00:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
       "source": "RAPS",
       "tier": "industry",
       "title": "FDA seeks feedback on Rx-to-non-Rx switches using the 505(b)(2) pathway",
@@ -792,8 +792,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+      "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
       "date": "2026-12-01T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
@@ -801,8 +801,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+      "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
       "date": "2026-12-01T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
@@ -918,26 +918,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: Heraeus Medical Components Removes Vascular Guidewires",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-heraeus-medical-components-removes-vascular-guidewires",
-      "date": "2026-11-25T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
       "title": "Insulin Pump Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps",
-      "date": "2026-11-25T05:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
       "date": "2026-11-25T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
@@ -949,6 +931,24 @@
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
       "date": "2026-11-25T05:00:00.000Z",
       "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: Heraeus Medical Components Removes Vascular Guidewires",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-heraeus-medical-components-removes-vascular-guidewires",
+      "date": "2026-11-25T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
+      "date": "2026-11-25T05:00:00.000Z",
+      "category": "Safety / PV",
       "priority": false
     },
     {
