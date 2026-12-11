@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T22:39:57.150Z",
+  "generated": "2026-12-11T23:27:44.469Z",
   "sources": [
     "FDA",
     "EMA",
@@ -22,7 +22,7 @@
     "Deals / Business",
     "General"
   ],
-  "count": 127,
+  "count": 130,
   "items": [
     {
       "source": "EMA",
@@ -32,6 +32,213 @@
       "date": "2026-11-27T11:00:00.000Z",
       "category": "Safety / PV",
       "priority": true
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+      "date": "2026-12-11T22:29:40.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+      "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+      "date": "2026-12-11T17:12:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
+      "link": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
+      "date": "2026-12-11T16:32:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Trouble in the BioNTech family as NewCo alliance with founders falls apart",
+      "link": "https://www.biospace.com/business/trouble-in-the-biontech-family-as-newco-alliance-with-founders-falls-apart",
+      "date": "2026-12-11T15:48:37.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Takeda’s Julie Kim era will see sharpened focus on narcolepsy, I&I and oncology",
+      "link": "https://www.biospace.com/business/takedas-julie-kim-era-will-see-sharpened-focus-on-narcolepsy-i-i-and-oncology",
+      "date": "2026-12-11T15:40:19.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "EMA",
+      "tier": "regulator",
+      "title": "EMA Management Board: highlights of December 2026 meeting",
+      "link": "https://www.ema.europa.eu/en/news/ema-management-board-highlights-december-2026-meeting",
+      "date": "2026-12-11T14:20:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Aligos, Alumis, Neumora make staff cuts in California, Massachusetts",
+      "link": "https://www.biospace.com/biospace-layoff-tracker",
+      "date": "2026-12-11T14:11:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Vanda raises guards against Bausch’s unsolicited $423M bid",
+      "link": "https://www.biospace.com/business/vanda-raises-guards-against-bauschs-unsolicited-423m-bid",
+      "date": "2026-12-11T13:46:04.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "This week in charts: the year in biotech M&A and IPOs",
+      "link": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+      "date": "2026-12-11T12:00:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "EMA",
+      "tier": "regulator",
+      "title": "New medicine for rare progressive bile duct disease recommended for authorisation",
+      "link": "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation",
+      "date": "2026-12-11T11:45:00.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
+      "link": "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/",
+      "date": "2026-12-11T11:30:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "EMA",
+      "tier": "regulator",
+      "title": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026",
+      "link": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+      "date": "2026-12-11T11:01:00.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Deep dive: China and US battle for control of biotech",
+      "link": "https://www.biospace.com/business/deep-dive-china-and-us-battle-for-control-of-biotech",
+      "date": "2026-12-11T05:36:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Gilead CAR T verdict looms over ASH as multiple myeloma showdown shapes up",
+      "link": "https://www.biospace.com/drug-development/gilead-car-t-verdict-looms-over-ash-as-multiple-myeloma-showdown-shapes-up",
+      "date": "2026-12-11T05:01:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "FDA Law Blog",
+      "tier": "industry",
+      "title": "Twenty-Eight Letters, One Refrain: FDA’s Thanksgiving-Week Telehealth Sweep Targets “FDA-Registered,” “Clinically Proven,” and Logos on the Vial",
+      "link": "https://www.thefdalawblog.com/2026/12/twenty-eight-letters-one-refrain-fdas-thanksgiving-week-telehealth-sweep-targets-fda-registered-clinically-proven-and-logos-on-the-vial/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=twenty-eight-letters-one-refrain-fdas-thanksgiving-week-telehealth-sweep-targets-fda-registered-clinically-proven-and-logos-on-the-vial",
+      "date": "2026-12-11T04:22:03.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA Law Blog",
+      "tier": "industry",
+      "title": "The Flexibility Papers, No. 9: Reasonably Likely, Not Nearly Certain: Making Accelerated Approval a Common Tool for Rare Diseases",
+      "link": "https://www.thefdalawblog.com/2026/12/the-flexibility-papers-no-9-reasonably-likely-not-nearly-certain-making-accelerated-approval-a-common-tool-for-rare-diseases/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-flexibility-papers-no-9-reasonably-likely-not-nearly-certain-making-accelerated-approval-a-common-tool-for-rare-diseases",
+      "date": "2026-12-11T04:18:48.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "FDA Law Blog",
+      "tier": "industry",
+      "title": "The Flexibility Papers, No. 8: Big-Batch Rules Should Not Apply to Small-Batch Diseases",
+      "link": "https://www.thefdalawblog.com/2026/12/the-flexibility-papers-no-8-big-batch-rules-should-not-apply-to-small-batch-diseases/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-flexibility-papers-no-8-big-batch-rules-should-not-apply-to-small-batch-diseases",
+      "date": "2026-12-11T03:24:52.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Jeffrey Lee Husband: Final Debarment Order",
+      "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25261/jeffrey-lee-husband-final-debarment-order",
+      "date": "2026-12-11T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
+      "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
+      "date": "2026-12-11T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "RAPS",
+      "tier": "industry",
+      "title": "This Week at FDA: Dems target RFK in new Congress, FDA targets GLP-1 telehealth firms, and CDRH has adopted SI",
+      "link": "https://www.raps.org/resource/this-week-at-fda-dems-target-rfk-in-new-congress-fda-targets-glp-1-telehealth-firms-and-cdrh-has-renamed-ai.html",
+      "date": "2026-12-11T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "RAPS",
+      "tier": "industry",
+      "title": "FDA broadens device enforcement beyond individual facilities",
+      "link": "https://www.raps.org/resource/fda-broadens-device-enforcement-beyond-individual-facilities.html",
+      "date": "2026-12-11T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Drug Safety",
+      "tier": "journal",
+      "title": "From Data to Decisions: Methodological Considerations for Real-World Evidence in Disease Areas with Multiple Lines of Treatment",
+      "link": "https://doi.org/10.1007/s40264-026-01760-9",
+      "date": "2026-12-11T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Drug Safety",
+      "tier": "journal",
+      "title": "The Importance of Drug Safety Surveillance in Changing Treatment Landscapes: SGLT2 Inhibitors in Type 2 Diabetes Mellitus",
+      "link": "https://doi.org/10.1007/s40264-026-01766-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
     },
     {
       "source": "BioSpace",
@@ -142,15 +349,6 @@
       "priority": false
     },
     {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "The biggest job market stories of the year",
-      "link": "https://www.biospace.com/job-trends/the-biggest-job-market-stories-of-the-year",
-      "date": "2026-12-10T05:00:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
       "source": "FDA Law Blog",
       "tier": "industry",
       "title": "The Flexibility Papers, No. 7: Measuring What Matters – Fit-for-Purpose Clinical Outcome Assessments in Rare Disease Development",
@@ -162,18 +360,36 @@
     {
       "source": "FDA Law Blog",
       "tier": "industry",
-      "title": "Twenty-Eight Letters, One Refrain: FDA’s Thanksgiving-Week Telehealth Sweep Targets “FDA-Registered,” “Clinically Proven,” and Logos on the Vial",
-      "link": "https://www.thefdalawblog.com/2026/12/twenty-eight-letters-one-refrain-fdas-thanksgiving-week-telehealth-sweep-targets-fda-registered-clinically-proven-and-logos-on-the-vial/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=twenty-eight-letters-one-refrain-fdas-thanksgiving-week-telehealth-sweep-targets-fda-registered-clinically-proven-and-logos-on-the-vial",
-      "date": "2026-12-10T02:15:57.000Z",
+      "title": "The Flexibility Papers No. 6: Rethinking the Randomized, p of 0.05 Default – Fit-for-Purpose Trial Design and Statistics for Rare Diseases",
+      "link": "https://www.thefdalawblog.com/2026/12/the-flexibility-papers-no-6-rethinking-the-randomized-p-of-0-05-default-fit-for-purpose-trial-design-and-statistics-for-rare-diseasesrao/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-flexibility-papers-no-6-rethinking-the-randomized-p-of-0-05-default-fit-for-purpose-trial-design-and-statistics-for-rare-diseasesrao",
+      "date": "2026-12-10T02:14:33.000Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
     {
-      "source": "FDA Law Blog",
+      "source": "RAPS",
       "tier": "industry",
-      "title": "The Flexibility Papers No. 6: Rethinking the Randomized, p of 0.05 Default – Fit-for-Purpose Trial Design and Statistics for Rare Diseases",
-      "link": "https://www.thefdalawblog.com/2026/12/the-flexibility-papers-no-6-rethinking-the-randomized-p-of-0-05-default-fit-for-purpose-trial-design-and-statistics-for-rare-diseasesrao/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-flexibility-papers-no-6-rethinking-the-randomized-p-of-0-05-default-fit-for-purpose-trial-design-and-statistics-for-rare-diseasesrao",
-      "date": "2026-12-10T02:14:33.000Z",
+      "title": "EU report urges better SoHO regulatory coordination",
+      "link": "https://www.raps.org/resource/eu-report-urges-better-soho-regulatory-coordination.html",
+      "date": "2026-12-10T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "RAPS",
+      "tier": "industry",
+      "title": "CDER warning letters hit decade high",
+      "link": "https://www.raps.org/resource/cder-warning-letters-hit-decade-high.html",
+      "date": "2026-12-10T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "RAPS",
+      "tier": "industry",
+      "title": "FDA prioritizes reviews of US-made generics",
+      "link": "https://www.raps.org/resource/fda-prioritizes-reviews-of-us-made-generics.html",
+      "date": "2026-12-10T00:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -205,42 +421,6 @@
       "priority": false
     },
     {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Sanofi departs oncology, neurology as new CEO’s vision comes into focus",
-      "link": "https://www.biospace.com/business/sanofi-departs-from-oncology-neurology-as-new-ceos-vision-comes-into-focus",
-      "date": "2026-12-09T16:12:32.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Lilly hits high note as psychedelic-based cheek film eases depression symptoms",
-      "link": "https://www.biospace.com/drug-development/lilly-hits-high-note-as-psychedelic-based-cheek-film-eases-depression-symptoms",
-      "date": "2026-12-09T15:49:41.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Lost in the system: ATS software can overlook qualified candidates",
-      "link": "https://www.biospace.com/job-trends/lost-in-the-system-ats-software-can-overlook-qualified-candidates",
-      "date": "2026-12-09T15:15:42.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "12 companies hiring in California",
-      "link": "https://www.biospace.com/job-trends/12-companies-hiring-in-california",
-      "date": "2026-12-09T14:45:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
       "source": "BioPharma Dive",
       "tier": "industry",
       "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
@@ -250,29 +430,11 @@
       "priority": false
     },
     {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "FDA warning letter threatens Hansa’s chances of approval, analysts say",
-      "link": "https://www.biospace.com/fda/fda-warning-letter-threatens-hansas-chances-of-approval-analysts-say",
-      "date": "2026-12-09T14:16:40.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
       "source": "BioPharma Dive",
       "tier": "industry",
       "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
       "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
       "date": "2026-12-09T12:18:00.000Z",
-      "category": "Deals / Business",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
-      "link": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
-      "date": "2026-12-09T08:00:00.000Z",
       "category": "Deals / Business",
       "priority": false
     },
@@ -376,33 +538,6 @@
       "priority": false
     },
     {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "J&J, with latest sales forecast, asks investors to think long-term",
-      "link": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
-      "date": "2026-12-08T17:10:54.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
-      "link": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
-      "date": "2026-12-08T14:01:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "FDA demands safeguards before approving Cogent drug for rare disease",
-      "link": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
-      "date": "2026-12-08T13:32:00.000Z",
-      "category": "Approval",
-      "priority": false
-    },
-    {
       "source": "FDA",
       "tier": "regulator",
       "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
@@ -443,15 +578,6 @@
       "tier": "industry",
       "title": "Industry, patient groups list guidance priorities for FDA’s device center",
       "link": "https://www.raps.org/resource/industry-patient-groups-list-guidance-priorities-for-fda-s-device-center.html",
-      "date": "2026-12-08T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "RAPS",
-      "tier": "industry",
-      "title": "Recon: Brenner promises to advocate for FDA staff; Member States see pain points in MDR text",
-      "link": "https://www.raps.org/resource/recon-brenner-promises-to-advocate-for-fda-staff-member-states-see-pain-points-in-mdr-text.html",
       "date": "2026-12-08T00:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -517,42 +643,6 @@
       "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order",
       "date": "2026-12-07T00:00:00.000Z",
       "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "RAPS",
-      "tier": "industry",
-      "title": "EU Parliament’s public health committee approves MDR and IVDR revisions",
-      "link": "https://www.raps.org/resource/eu-parliament-s-public-health-committee-approves-mdr-and-ivdr-revisions.html",
-      "date": "2026-12-07T00:00:00.000Z",
-      "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "RAPS",
-      "tier": "industry",
-      "title": "FDA robotic medical device workshop focuses on safety and promise of autonomous, teleoperative capabilities",
-      "link": "https://www.raps.org/resource/fda-robotic-medical-device-workshop-focuses-on-safety-and-promise-of-autonomous-teleoperative-capabilities.html",
-      "date": "2026-12-07T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "RAPS",
-      "tier": "industry",
-      "title": "Recon: In vivo gene editing approaches FDA decision; China proposes streamlined treatment of innovative medicines",
-      "link": "https://www.raps.org/resource/recon-in-vivo-gene-editing-approaches-fda-decision-china-proposes-streamlined-treatment-of-innovative-medicines.html",
-      "date": "2026-12-07T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "RAPS",
-      "tier": "industry",
-      "title": "Asia Pacific Roundup: TGA seeks feedback on regulating patient-matched medical devices",
-      "link": "https://www.raps.org/resource/asia-pacific-roundup-tga-seeks-feedback-on-regulating-patient-matched-medical-devices.html",
-      "date": "2026-12-07T00:00:00.000Z",
-      "category": "General",
       "priority": false
     },
     {
@@ -630,19 +720,19 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+      "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
       "date": "2026-12-03T05:00:00.000Z",
-      "category": "Regulatory / Policy",
+      "category": "Safety / PV",
       "priority": false
     },
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+      "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
       "date": "2026-12-03T05:00:00.000Z",
-      "category": "Safety / PV",
+      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -655,39 +745,12 @@
       "priority": false
     },
     {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation; Guidance for Industry; Availability",
-      "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24478/e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation-guidance-for-industry",
-      "date": "2026-12-03T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA Law Blog",
-      "tier": "industry",
-      "title": "Only a Sweet Sixteen Years in the Making! DEA Finalizes the Telemedicine Special Registration (and Builds Itself an Eight-Month On-Ramp)",
-      "link": "https://www.thefdalawblog.com/2026/12/only-a-sweet-sixteen-years-in-the-making-dea-finalizes-the-telemedicine-special-registration-and-builds-itself-an-eight-month-on-ramp/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=only-a-sweet-sixteen-years-in-the-making-dea-finalizes-the-telemedicine-special-registration-and-builds-itself-an-eight-month-on-ramp",
-      "date": "2026-12-02T10:06:24.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
       "source": "FDA",
       "tier": "regulator",
       "title": "Reverse Central Venous Recanalization System Recall: Merit Medical Systems Removes Surfacer Inside-Out Access Catheter System",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside",
       "date": "2026-12-02T05:00:00.000Z",
       "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
-      "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
-      "date": "2026-12-02T00:00:00.000Z",
-      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -702,8 +765,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+      "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
       "date": "2026-12-01T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
@@ -711,8 +774,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+      "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
       "date": "2026-12-01T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
@@ -783,8 +846,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: ICU Medical Removes Portex Endotracheal Tubes",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
+      "title": "Early Alert: Heraeus Medical Components Removes Vascular Guidewires",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-heraeus-medical-components-removes-vascular-guidewires",
       "date": "2026-11-25T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -792,10 +855,10 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
+      "title": "Early Alert: ICU Medical Removes Portex Endotracheal Tubes",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
       "date": "2026-11-25T05:00:00.000Z",
-      "category": "Safety / PV",
+      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -810,10 +873,10 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: Heraeus Medical Components Removes Vascular Guidewires",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-heraeus-medical-components-removes-vascular-guidewires",
+      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
       "date": "2026-11-25T05:00:00.000Z",
-      "category": "Regulatory / Policy",
+      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -850,24 +913,6 @@
       "link": "https://doi.org/10.1177/20420986261510924",
       "date": "2026-11-25T00:00:00.000Z",
       "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Green Lumber Holdings, LLC Issues Recall and Consumer Safety Alert",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/green-lumber-holdings-llc-issues-recall-and-consumer-safety-alert",
-      "date": "2026-11-24T05:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA Law Blog",
-      "tier": "industry",
-      "title": "Webinar: Devices Decoded &#8211; 2026 Medical Device Year in Review",
-      "link": "https://www.thefdalawblog.com/2026/11/webinar-devices-decoded-2026-medical-device-year-in-review/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=webinar-devices-decoded-2026-medical-device-year-in-review",
-      "date": "2026-11-24T01:49:56.000Z",
-      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -1033,15 +1078,6 @@
       "priority": false
     },
     {
-      "source": "Drug Safety",
-      "tier": "journal",
-      "title": "Pharmacovigilance of Maternal Vaccines in Africa: An Analysis of Reporting Patterns from VigiBase®, 2010–2024",
-      "link": "https://doi.org/10.1007/s40264-026-01725-y",
-      "date": "2026-11-10T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
       "source": "Therapeutic Advances in Drug Safety",
       "tier": "journal",
       "title": "Comparative ocular adverse events across immune checkpoint and targeted therapies in melanoma: A FAERS-based pharmacovigilance analysis",
@@ -1056,15 +1092,6 @@
       "title": "Goserelin-triggered immune-mediated rhabdomyolysis in a patient receiving long-term rosuvastatin therapy: A case report",
       "link": "https://doi.org/10.1177/20420986261506131",
       "date": "2026-11-03T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Drug Safety",
-      "tier": "journal",
-      "title": "Understanding the Relationship between Causality Assessment and Drug Labeling Practices: An Evaluation of US Regulations and FDA Policy Documents",
-      "link": "https://doi.org/10.1007/s40264-026-01710-5",
-      "date": "2026-10-30T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
     },
