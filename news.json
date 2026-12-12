@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:27:44.469Z",
+  "generated": "2026-12-12T22:08:45.968Z",
   "sources": [
     "FDA",
     "EMA",
@@ -22,7 +22,7 @@
     "Deals / Business",
     "General"
   ],
-  "count": 130,
+  "count": 115,
   "items": [
     {
       "source": "EMA",
@@ -34,12 +34,21 @@
       "priority": true
     },
     {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-      "link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-      "date": "2026-12-11T22:29:40.000Z",
-      "category": "Approval",
+      "source": "Drug Safety",
+      "tier": "journal",
+      "title": "Sensitivity of Disproportionality Estimates to Deduplication Strategies in the FDA Adverse Event Reporting System: A Comparative Methods Study",
+      "link": "https://doi.org/10.1007/s40264-026-01761-8",
+      "date": "2026-12-12T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Drug Safety",
+      "tier": "journal",
+      "title": "Named Entity Recognition of Clinical Concepts in Safety Reports using Large Language Models and BERT",
+      "link": "https://doi.org/10.1007/s40264-026-01759-2",
+      "date": "2026-12-12T00:00:00.000Z",
+      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -236,6 +245,15 @@
       "tier": "journal",
       "title": "The Importance of Drug Safety Surveillance in Changing Treatment Landscapes: SGLT2 Inhibitors in Type 2 Diabetes Mellitus",
       "link": "https://doi.org/10.1007/s40264-026-01766-3",
+      "date": "2026-12-11T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Pharmacoepidemiology & Drug Safety",
+      "tier": "journal",
+      "title": "Trends in Utilization and Persistence on Adjuvant Hormonal Therapy for Nonmetastatic Breast Cancer in UK Primary Care, 2004–2023",
+      "link": "https://doi.org/10.1002/pds.70563",
       "date": "2026-12-11T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
@@ -538,15 +556,6 @@
       "priority": false
     },
     {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
-      "date": "2026-12-08T05:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
       "source": "FDA Law Blog",
       "tier": "industry",
       "title": "If You’re Focused on the Definition of UPF, You Might be Missing the Train",
@@ -597,24 +606,6 @@
       "title": "New report provides first EU-level analysis of antimicrobial use by animal species",
       "link": "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
       "date": "2026-12-07T21:10:28.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
-      "date": "2026-12-07T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
-      "date": "2026-12-07T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -709,48 +700,12 @@
       "priority": false
     },
     {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-      "link": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "date": "2026-12-03T16:11:03.000Z",
-      "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
-      "date": "2026-12-03T05:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
-      "date": "2026-12-03T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
       "source": "Federal Register (FDA)",
       "tier": "regulator",
       "title": "Section 505(b)(2) Applications Proposing Nonprescription Use; Request for Information",
       "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24479/section-505b2-applications-proposing-nonprescription-use-request-for-information",
       "date": "2026-12-03T00:00:00.000Z",
       "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Reverse Central Venous Recanalization System Recall: Merit Medical Systems Removes Surfacer Inside-Out Access Catheter System",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside",
-      "date": "2026-12-02T05:00:00.000Z",
-      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -763,38 +718,11 @@
       "priority": false
     },
     {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
-      "date": "2026-12-01T05:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
-      "date": "2026-12-01T05:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
       "source": "Pharmacoepidemiology & Drug Safety",
       "tier": "journal",
       "title": "Introduction to Concepts in Artificial Intelligence and Machine Learning for Pharmacoepidemiologists: Agentic AI",
       "link": "https://doi.org/10.1002/pds.70534",
       "date": "2026-12-01T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
-      "date": "2026-11-30T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
     },
@@ -840,42 +768,6 @@
       "title": "The Drug-RElated Hospitalizations for Nursing HOme Residents (RENHO 2) Study: A Nationwide Study in the French National Health data System (SNDS)",
       "link": "https://doi.org/10.1007/s40264-026-01748-5",
       "date": "2026-11-27T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Early Alert: Heraeus Medical Components Removes Vascular Guidewires",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-heraeus-medical-components-removes-vascular-guidewires",
-      "date": "2026-11-25T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Early Alert: ICU Medical Removes Portex Endotracheal Tubes",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
-      "date": "2026-11-25T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Insulin Pump Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps",
-      "date": "2026-11-25T05:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
-      "date": "2026-11-25T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
     },
@@ -1024,15 +916,6 @@
       "priority": false
     },
     {
-      "source": "Drug Safety",
-      "tier": "journal",
-      "title": "Discontinuation of Additional Risk Minimisation Measure Tools Implemented at Authorisation for Centrally Authorised Medicinal Products in the EU",
-      "link": "https://doi.org/10.1007/s40264-026-01749-4",
-      "date": "2026-11-15T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
       "source": "Pharmacoepidemiology & Drug Safety",
       "tier": "journal",
       "title": "Which Marginal Estimator to Apply for External Comparator Studies: The ATT , ATE , ATU , or ATO ?",
@@ -1057,24 +940,6 @@
       "link": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
       "date": "2026-11-13T11:00:00.000Z",
       "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "Pharmacoepidemiology & Drug Safety",
-      "tier": "journal",
-      "title": "Validation of ICD ‐10‐ CM Codes for Bleeding in Patients With an Indication for Antithrombotic Therapy",
-      "link": "https://doi.org/10.1002/pds.70531",
-      "date": "2026-11-13T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Drug Safety",
-      "tier": "journal",
-      "title": "A Data-Mining Study of the Safety of the 20-Valent Pneumococcal Conjugate Vaccine in Adults in the Vaccine Safety Datalink",
-      "link": "https://doi.org/10.1007/s40264-026-01742-x",
-      "date": "2026-11-10T00:00:00.000Z",
-      "category": "Safety / PV",
       "priority": false
     },
     {
