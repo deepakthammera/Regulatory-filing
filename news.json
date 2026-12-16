@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T02:18:39.448Z",
+  "generated": "2026-12-16T17:13:27.845Z",
   "sources": [
     "FDA",
     "EMA",
@@ -22,7 +22,7 @@
     "Deals / Business",
     "General"
   ],
-  "count": 133,
+  "count": 134,
   "items": [
     {
       "source": "EMA",
@@ -43,15 +43,6 @@
       "priority": true
     },
     {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Cabaletta crashes on report of patient death in CAR T cell autoimmune trial",
-      "link": "https://www.biospace.com/drug-development/cabaletta-crashes-on-report-of-patient-death-in-car-t-cell-autoimmune-trial",
-      "date": "2026-12-14T15:45:35.000Z",
-      "category": "Safety / PV",
-      "priority": true
-    },
-    {
       "source": "EMA",
       "tier": "regulator",
       "title": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 23-26 November 2026",
@@ -59,6 +50,150 @@
       "date": "2026-11-27T11:00:00.000Z",
       "category": "Safety / PV",
       "priority": true
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "Xenon bounces back with surprise win in depression study",
+      "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+      "date": "2026-12-16T16:50:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+      "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+      "date": "2026-12-16T16:27:35.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Xenon stock jumps 25% as lead asset wins in depression, despite high dropout rate",
+      "link": "https://www.biospace.com/drug-development/xenon-stock-jumps-25-as-lead-asset-wins-in-depression-despite-high-dropout-rate",
+      "date": "2026-12-16T16:23:35.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Kyverna’s CAR T gets quick FDA review, sparking hope for autoimmune cell therapy",
+      "link": "https://www.biospace.com/fda/kyvernas-car-t-gets-quick-fda-review-sparking-hope-for-autoimmune-cell-therapy",
+      "date": "2026-12-16T15:37:08.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+      "link": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+      "date": "2026-12-16T15:13:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "FDA rejects Praxis’ epilepsy drug as analysts eye larger essential tremor opportunity",
+      "link": "https://www.biospace.com/fda/fda-rejects-praxis-epilepsy-drug-as-analysts-eye-larger-essential-tremor-opportunity",
+      "date": "2026-12-16T14:46:26.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Bayer pads cardio pipeline with China’s Ribo in $1B-plus deal after Sunharbo nod",
+      "link": "https://www.biospace.com/deals/bayer-pads-cardio-pipeline-with-chinas-ribo-in-1b-plus-deal-after-sunharbo-nod",
+      "date": "2026-12-16T13:39:08.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "2026 IPO stock tracker: How newly public biotechs are performing",
+      "link": "https://www.biospace.com/business/2026-ipo-stock-tracker-how-biotechs-new-to-public-markets-are-performing",
+      "date": "2026-12-16T12:22:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "EMA",
+      "tier": "regulator",
+      "title": "María Lamas nominated as new Executive Director of EMA",
+      "link": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
+      "date": "2026-12-16T12:05:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "AstraZeneca picks up Rhythm, BMS’ ‘stunning’ stroke failure, Marbán out at Capricor",
+      "link": "https://www.biospace.com/business/astrazeneca-picks-up-rhythm-bms-stunning-stroke-failure-marban-out-at-capricor",
+      "date": "2026-12-16T10:16:34.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "5 China storylines that highlight biopharma’s shifting global landscape in 2026",
+      "link": "https://www.biospace.com/business/5-china-storylines-that-highlight-biopharmas-shifting-global-landscape-in-2026",
+      "date": "2026-12-16T05:20:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Novartis’ shares are up 8% after a brutal year. What gives?",
+      "link": "https://www.biospace.com/business/novartis-shares-are-up-8-after-a-brutal-year-what-gives",
+      "date": "2026-12-16T05:01:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Opinion: What leadership doesn’t say still gets heard",
+      "link": "https://www.biospace.com/career-advice/opinion-what-leadership-doesnt-say-still-gets-heard",
+      "date": "2026-12-16T05:00:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "FDA Law Blog",
+      "tier": "industry",
+      "title": "Beyond the Blame Game: Lessons from FDA’s Latest BIMO Warning Letter",
+      "link": "https://www.thefdalawblog.com/2026/12/beyond-the-blame-game-lessons-from-fdas-latest-bimo-warning-letter/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=beyond-the-blame-game-lessons-from-fdas-latest-bimo-warning-letter",
+      "date": "2026-12-16T03:57:46.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
+      "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft",
+      "date": "2026-12-16T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators; Guidance for Industry and Food and Drug Administration Staff; Availability",
+      "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved",
+      "date": "2026-12-16T00:00:00.000Z",
+      "category": "Approval",
+      "priority": false
     },
     {
       "source": "EMA",
@@ -165,15 +300,6 @@
       "title": "Call for expressions of interest for representatives of patients’ organisations on EMA’s Committee for Orphan Medicinal Products (COMP)",
       "link": "https://www.ema.europa.eu/en/news/call-expressions-interest-representatives-patients-organisations-emas-committee-orphan-medicinal-products-comp",
       "date": "2026-12-15T11:45:19.000Z",
-      "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Lytix’s ruxotemitide-Keytruda combo induces 59% pathological complete response rate in melanoma",
-      "link": "https://www.biospace.com/drug-development/lytixs-ruxotemitide-keytruda-combo-induces-59-pathological-complete-response-rate-in-melanoma",
-      "date": "2026-12-15T10:40:00.000Z",
       "category": "Approval",
       "priority": false
     },
@@ -286,15 +412,6 @@
       "priority": false
     },
     {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "CEO Marbán out as Capricor cuts 45% of employees but vows to keep fighting for Duchenne therapy",
-      "link": "https://www.biospace.com/business/ceo-marban-out-as-capricor-cuts-45-of-employees-but-vows-to-keep-fighting-for-duchenne-therapy",
-      "date": "2026-12-14T18:32:46.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
       "source": "BioPharma Dive",
       "tier": "industry",
       "title": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
@@ -304,66 +421,12 @@
       "priority": false
     },
     {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "FDA approves Saol’s Kindosys as first-ever treatment for ultrarare mitochondrial disease",
-      "link": "https://www.biospace.com/fda/fda-approves-saols-kindosys-as-first-ever-treatment-for-ultrarare-mitochondrial-disease",
-      "date": "2026-12-14T15:57:04.000Z",
-      "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "BMS’ milvexian suffers ‘stunning’ stroke failure, clouding growth picture",
-      "link": "https://www.biospace.com/drug-development/bms-milvexian-suffers-stunning-stroke-failure-clouding-growth-picture",
-      "date": "2026-12-14T15:34:24.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Sarepta’s siRNA hopes remain alive after mixed mid-stage data in FSHD1, DM1",
-      "link": "https://www.biospace.com/drug-development/sareptas-sirna-hopes-remain-alive-after-mixed-mid-stage-data-in-fshd1-dm1",
-      "date": "2026-12-14T15:26:42.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "J&J’s trispecific drives 100% overall response rate in multiple myeloma",
-      "link": "https://www.biospace.com/drug-development/j-js-trispecific-drives-100-overall-response-rate-in-multiple-myeloma",
-      "date": "2026-12-14T15:22:11.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Vanda shares falter after FDA rejects psoriasis drug over manufacturing concerns",
-      "link": "https://www.biospace.com/fda/vanda-shares-falter-after-fda-rejects-psoriasis-drug-over-manufacturing-concerns",
-      "date": "2026-12-14T14:56:33.000Z",
-      "category": "Approval",
-      "priority": false
-    },
-    {
       "source": "BioPharma Dive",
       "tier": "industry",
       "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
       "link": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
       "date": "2026-12-14T14:17:00.000Z",
       "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Lilly’s got a lot to talk about at ASH after Ajax, Kelonia hematology buys",
-      "link": "https://www.biospace.com/drug-development/lillys-got-a-lot-to-talk-about-at-ash-after-ajax-kelonia-hematology-buys",
-      "date": "2026-12-14T13:55:48.000Z",
-      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -382,15 +445,6 @@
       "link": "https://www.biopharmadive.com/spons/the-expanding-role-of-testing-in-clinical-trial-design/876521/",
       "date": "2026-12-14T10:00:00.000Z",
       "category": "Clinical trial",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "From risk to readiness: Building safety evidence before submission",
-      "link": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
-      "date": "2026-12-14T10:00:00.000Z",
-      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -508,24 +562,6 @@
       "link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
       "date": "2026-12-11T22:29:40.000Z",
       "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-      "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-      "date": "2026-12-11T17:12:00.000Z",
-      "category": "Deals / Business",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
-      "link": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
-      "date": "2026-12-11T16:32:00.000Z",
-      "category": "Deals / Business",
       "priority": false
     },
     {
@@ -772,15 +808,6 @@
       "priority": false
     },
     {
-      "source": "FDA Law Blog",
-      "tier": "industry",
-      "title": "If You’re Focused on the Definition of UPF, You Might be Missing the Train",
-      "link": "https://www.thefdalawblog.com/2026/12/if-youre-focused-on-the-definition-of-upf-you-might-be-missing-the-train/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=if-youre-focused-on-the-definition-of-upf-you-might-be-missing-the-train",
-      "date": "2026-12-08T02:05:19.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
       "source": "Federal Register (FDA)",
       "tier": "regulator",
       "title": "Sunlamp Products; Amendment to Performance Standard",
@@ -810,8 +837,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
+      "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
       "date": "2026-12-07T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -819,8 +846,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
+      "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
       "date": "2026-12-07T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -832,15 +859,6 @@
       "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for",
       "date": "2026-12-07T00:00:00.000Z",
       "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Donald Nchamukong: Final Debarment Order",
-      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order",
-      "date": "2026-12-07T00:00:00.000Z",
-      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -859,15 +877,6 @@
       "link": "https://www.ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation",
       "date": "2026-12-04T11:30:00.000Z",
       "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate",
-      "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
-      "date": "2026-12-04T00:00:00.000Z",
-      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -891,19 +900,19 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+      "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
       "date": "2026-12-03T05:00:00.000Z",
-      "category": "Safety / PV",
+      "category": "Regulatory / Policy",
       "priority": false
     },
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+      "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
       "date": "2026-12-03T05:00:00.000Z",
-      "category": "Regulatory / Policy",
+      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -927,8 +936,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Dechra Veterinary Products, LLC Recalls Eighteen Lots of Tzed® (Tiletamine and Zolazepam [A1.1] for Injection), 100 mg/mL, 5 mL Vials For Use in Dogs and Cats Due to Potential Presence of Particulate Matter",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11-injection",
+      "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
       "date": "2026-12-01T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
@@ -936,8 +945,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+      "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
       "date": "2026-12-01T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
