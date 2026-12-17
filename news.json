@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T17:13:27.845Z",
+  "generated": "2026-12-17T13:00:46.182Z",
   "sources": [
     "FDA",
     "EMA",
@@ -50,6 +50,114 @@
       "date": "2026-11-27T11:00:00.000Z",
       "category": "Safety / PV",
       "priority": true
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Capricor will nearly halve workforce while pushing Duchenne therapy forward",
+      "link": "https://www.biospace.com/biospace-layoff-tracker",
+      "date": "2026-12-17T11:01:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "11 companies hiring in Massachusetts",
+      "link": "https://www.biospace.com/job-trends/11-companies-hiring-in-massachusetts",
+      "date": "2026-12-17T05:00:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Biopharmas are shaking up their C-suites: A rundown of recent changes and what’s driving them",
+      "link": "https://www.biospace.com/job-trends/biopharmas-are-shaking-up-their-c-suites-a-rundown-of-recent-changes-and-whats-driving-them",
+      "date": "2026-12-17T05:00:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Behind the cuts: 2 biopharma professionals tell their layoff stories",
+      "link": "https://www.biospace.com/job-trends/behind-the-cuts-2-biopharma-professionals-tell-their-layoff-stories",
+      "date": "2026-12-17T05:00:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "FDA Law Blog",
+      "tier": "industry",
+      "title": "Out of Date on Arrival? FDA Issues Draft Stability Guidance, With Alignment to the New ICH Q1 to Follow",
+      "link": "https://www.thefdalawblog.com/2026/12/out-of-date-on-arrival-fda-issues-draft-stability-guidance-with-alignment-to-the-new-ich-q1-to-follow/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=out-of-date-on-arrival-fda-issues-draft-stability-guidance-with-alignment-to-the-new-ich-q1-to-follow",
+      "date": "2026-12-17T04:30:28.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Medical Devices; Exemptions From Premarket Notification: Class I Devices",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25725/medical-devices-exemptions-from-premarket-notification-class-i-devices",
+      "date": "2026-12-17T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Medical Devices; Exemptions From Premarket Notification: Class II Devices",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25665/medical-devices-exemptions-from-premarket-notification-class-ii-devices",
+      "date": "2026-12-17T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
+      "date": "2026-12-17T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Authorization of Emergency Use of an In Vitro Diagnostic Device in Response to an Outbreak of Mpox; Availability",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25629/authorization-of-emergency-use-of-an-in-vitro-diagnostic-device-in-response-to-an-outbreak-of-mpox",
+      "date": "2026-12-17T00:00:00.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Medical Devices; Dental Devices; Classification of the Dental Image Analyzer",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
+      "date": "2026-12-17T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "GSK gains COPD drug in buyout of stealthy startup",
+      "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+      "date": "2026-12-16T21:00:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "Alkermes pops on new data for sleep drug",
+      "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+      "date": "2026-12-16T17:14:00.000Z",
+      "category": "General",
+      "priority": false
     },
     {
       "source": "BioPharma Dive",
@@ -196,6 +304,24 @@
       "priority": false
     },
     {
+      "source": "Pharmacoepidemiology & Drug Safety",
+      "tier": "journal",
+      "title": "Impact of EU Risk Minimisation Measures Related to Meningioma on Predominantly Low‐Dose Nomegestrol Acetate and Chlormadinone Acetate: A Multinational DARWIN EU Study",
+      "link": "https://doi.org/10.1002/pds.70533",
+      "date": "2026-12-16T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Therapeutic Advances in Drug Safety",
+      "tier": "journal",
+      "title": "Author response to comment on “machine learning studies of drug-induced nephrotoxicity: A scoping review”",
+      "link": "https://doi.org/10.1177/20420986261519513",
+      "date": "2026-12-16T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
       "source": "EMA",
       "tier": "regulator",
       "title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -255,42 +381,6 @@
       "title": "Sanofi faced little competition in quest to buy Insmed for $41B",
       "link": "https://www.biospace.com/business/sanofi-faced-little-competition-in-quest-to-buy-insmed-for-41b",
       "date": "2026-12-15T14:34:15.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Capricor will nearly halve workforce while pushing Duchenne therapy forward",
-      "link": "https://www.biospace.com/biospace-layoff-tracker",
-      "date": "2026-12-15T14:11:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Novartis wins FDA nod for 1st targeted Sjögren's drug but narrow label could limit uptake",
-      "link": "https://www.biospace.com/fda/novartis-wins-fda-nod-for-1st-targeted-sjogrens-drug-but-narrow-label-could-limit-uptake",
-      "date": "2026-12-15T14:05:42.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "AstraZeneca’s Rhythm rare disease buy is signed, sealed, delivered for $11.2B",
-      "link": "https://www.biospace.com/business/astrazenecas-rhythm-rare-disease-buy-is-signed-sealed-delivered-for-11-2b",
-      "date": "2026-12-15T13:40:07.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Roche’s Chugai bets $1B-plus in biobucks for back-heavy cancer collab with Frontier",
-      "link": "https://www.biospace.com/deals/roches-chugai-bets-1b-plus-in-biobucks-for-back-heavy-cancer-collab-with-frontier",
-      "date": "2026-12-15T12:24:34.000Z",
       "category": "General",
       "priority": false
     },
@@ -421,30 +511,12 @@
       "priority": false
     },
     {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
-      "link": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
-      "date": "2026-12-14T14:17:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
       "source": "EMA",
       "tier": "regulator",
       "title": "Electronic product information (ePI) goes live: submissions start with vaccines",
       "link": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
       "date": "2026-12-14T11:00:00.000Z",
       "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "The expanding role of testing in clinical trial design",
-      "link": "https://www.biopharmadive.com/spons/the-expanding-role-of-testing-in-clinical-trial-design/876521/",
-      "date": "2026-12-14T10:00:00.000Z",
-      "category": "Clinical trial",
       "priority": false
     },
     {
@@ -709,15 +781,6 @@
       "priority": false
     },
     {
-      "source": "FDA Law Blog",
-      "tier": "industry",
-      "title": "“Narcotic” v. “Opioid”: What’s in a Name?",
-      "link": "https://www.thefdalawblog.com/2026/12/narcotic-v-opioid-whats-in-a-name/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=narcotic-v-opioid-whats-in-a-name",
-      "date": "2026-12-09T01:17:38.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
       "source": "Federal Register (FDA)",
       "tier": "regulator",
       "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Body Temperature Sensing Software",
@@ -740,33 +803,6 @@
       "tier": "regulator",
       "title": "Medical Devices; Orthopedic Devices; Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating",
       "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
-      "date": "2026-12-09T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Medical Devices; Ophthalmic Devices; Classification of the Home Monitoring Ophthalmic Imaging Device",
-      "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
-      "date": "2026-12-09T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis",
-      "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
-      "date": "2026-12-09T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Substances Generally Recognized as Safe; Extension of Comment Period",
-      "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24900/substances-generally-recognized-as-safe-extension-of-comment-period",
       "date": "2026-12-09T00:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -808,15 +844,6 @@
       "priority": false
     },
     {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Sunlamp Products; Amendment to Performance Standard",
-      "link": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
-      "date": "2026-12-08T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
       "source": "Pharmacoepidemiology & Drug Safety",
       "tier": "journal",
       "title": "Correction to “The Veterans Aging Cohort Study ( VACS )‐National: A Real‐World Data Source Profile”",
@@ -850,15 +877,6 @@
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
       "date": "2026-12-07T05:00:00.000Z",
       "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
-      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for",
-      "date": "2026-12-07T00:00:00.000Z",
-      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -1105,15 +1123,6 @@
       "priority": false
     },
     {
-      "source": "Pharmacoepidemiology & Drug Safety",
-      "tier": "journal",
-      "title": "Which Marginal Estimator to Apply for External Comparator Studies: The ATT , ATE , ATU , or ATO ?",
-      "link": "https://doi.org/10.1002/pds.70523",
-      "date": "2026-11-15T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
       "source": "Therapeutic Advances in Drug Safety",
       "tier": "journal",
       "title": "Comparative ocular adverse events across immune checkpoint and targeted therapies in melanoma: A FAERS-based pharmacovigilance analysis",
@@ -1218,15 +1227,6 @@
       "title": "Evaluation of digoxin dosing and therapeutic drug monitoring in adult patients receiving continuous venovenous hemodiafiltration",
       "link": "https://doi.org/10.1177/20420986261481989",
       "date": "2026-09-01T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Therapeutic Advances in Drug Safety",
-      "tier": "journal",
-      "title": "An assessment of medication errors and associated factors to strengthen patient safety practices in a tertiary hospital in Cameroon",
-      "link": "https://doi.org/10.1177/20420986261477866",
-      "date": "2026-08-21T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
     }
