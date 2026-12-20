@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T12:03:20.304Z",
+  "generated": "2026-12-20T12:12:48.587Z",
   "sources": [
     "FDA",
     "EMA",
@@ -47,7 +47,7 @@
       "tier": "regulator",
       "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
       "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
-      "date": "2026-12-19T12:02:56.951Z",
+      "date": "2026-12-20T12:12:28.153Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -56,7 +56,7 @@
       "tier": "regulator",
       "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
       "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
-      "date": "2026-12-19T12:02:56.951Z",
+      "date": "2026-12-20T12:12:28.153Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -65,7 +65,7 @@
       "tier": "regulator",
       "title": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
       "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25936/recommendations-to-reduce-the-risk-of-transmission-of-mycobacterium-tuberculosis-mtb-by-human-cells",
-      "date": "2026-12-19T12:02:56.951Z",
+      "date": "2026-12-20T12:12:28.153Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -74,7 +74,7 @@
       "tier": "regulator",
       "title": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
       "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human",
-      "date": "2026-12-19T12:02:56.951Z",
+      "date": "2026-12-20T12:12:28.153Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -83,8 +83,17 @@
       "tier": "regulator",
       "title": "Rhodes Pharmaceuticals LLC, et al.; Withdrawal of Approval of 23 Abbreviated New Drug Applications",
       "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25932/rhodes-pharmaceuticals-llc-et-al-withdrawal-of-approval-of-23-abbreviated-new-drug-applications",
-      "date": "2026-12-19T12:02:56.951Z",
+      "date": "2026-12-20T12:12:28.153Z",
       "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+      "date": "2026-12-18T22:34:36.000Z",
+      "category": "Approval",
       "priority": false
     },
     {
@@ -948,15 +957,6 @@
       "title": "Flumazenil Reversal After Remimazolam‐Based Total Intravenous Anesthesia and Postoperative Hyperactive Delirium Requiring Pharmacological Treatment in Older Patients Undergoing Hip Fracture Surgery: A Target Trial Emulation",
       "link": "https://doi.org/10.1002/pds.70557",
       "date": "2026-12-09T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
-      "date": "2026-12-08T05:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
     },
