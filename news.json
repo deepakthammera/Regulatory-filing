@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:16:51.242Z",
+  "generated": "2026-12-22T13:59:02.617Z",
   "sources": [
     "FDA",
     "EMA",
@@ -41,6 +41,213 @@
       "date": "2026-11-27T11:00:00.000Z",
       "category": "Safety / PV",
       "priority": true
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
+      "link": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+      "date": "2026-12-22T12:00:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Most impactful biopharma M&A deals of 2026",
+      "link": "https://www.biospace.com/business/most-impactful-biopharma-m-a-deals-of-2026",
+      "date": "2026-12-22T05:56:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "5 top biopharma investment trends of 2026",
+      "link": "https://www.biospace.com/business/5-top-biopharma-investment-trends-of-2026",
+      "date": "2026-12-22T05:55:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "19 biotechs closed up shop in 2026 despite industry rebound",
+      "link": "https://www.biospace.com/business/19-biotechs-closed-up-shop-in-2026-despite-industry-rebound",
+      "date": "2026-12-22T05:28:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "GSK halts enrollment for 5 ADC trials amid safety review",
+      "link": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review",
+      "date": "2026-12-22T02:43:05.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Revocation of Food Standards for Milk and Cream, Cheeses and Related Cheese Products, and Frozen Desserts",
+      "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen",
+      "date": "2026-12-22T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Radiological Devices Panel of the Medical Devices Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-WRClear Device Sponsored By Whiterabbit.ai",
+      "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26039/radiological-devices-panel-of-the-medical-devices-advisory-committee-notice-of-meeting-establishment",
+      "date": "2026-12-22T00:00:00.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program; Pilot Program Announcement",
+      "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
+      "date": "2026-12-22T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
+      "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26036/informative-bayesian-methods-in-pediatric-clinical-trials-draft-guidance-for-industry-availability",
+      "date": "2026-12-22T00:00:00.000Z",
+      "category": "Clinical trial",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Evaluating Test Methods in Over-the-Counter (OTC) Monographs for OTC Monograph Drugs; Request for Information",
+      "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26035/evaluating-test-methods-in-over-the-counter-otc-monographs-for-otc-monograph-drugs-request-for",
+      "date": "2026-12-22T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Extension of Comment Period",
+      "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26034/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
+      "date": "2026-12-22T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Notice of Approval of Product Under Voucher: Rare Pediatric Disease Priority Review Voucher; WILSERDLY (giredestrant)",
+      "link": "https://www.federalregister.gov/documents/2026/12/22/2026-25982/notice-of-approval-of-product-under-voucher-rare-pediatric-disease-priority-review-voucher-wilserdly",
+      "date": "2026-12-22T00:00:00.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "cAMPfield sparks up another oral IBD asset in $825M Salubris deal",
+      "link": "https://www.biospace.com/deals/campfield-sparks-up-another-oral-ibd-asset-in-825m-salubris-deal",
+      "date": "2026-12-21T20:46:51.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Vistagen cuts staff for 3rd time this year",
+      "link": "https://www.biospace.com/biospace-layoff-tracker",
+      "date": "2026-12-21T20:45:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "J&J, Veraxa chase new cancer therapies with $1B+ deal",
+      "link": "https://www.biospace.com/deals/j-j-veraxa-chase-new-cancer-therapies-with-1b-deal",
+      "date": "2026-12-21T19:14:40.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+      "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+      "date": "2026-12-21T18:05:00.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+      "link": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+      "date": "2026-12-21T17:15:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+      "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+      "date": "2026-12-21T16:39:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Amgen’s Soufflé pact for siRNA work could rise over $7 billion",
+      "link": "https://www.biospace.com/deals/amgens-souffle-pact-for-sirna-work-could-rise-over-7-billion",
+      "date": "2026-12-21T16:07:10.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "FDA rejects Camurus, Hansa approval filings over manufacturing issues",
+      "link": "https://www.biospace.com/drug-delivery/fda-rejects-camurus-hansa-approval-filings-over-manufacturing-issues",
+      "date": "2026-12-21T15:46:07.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Novartis closes out 2026 with another late-stage failure in immune thrombocytopenia",
+      "link": "https://www.biospace.com/drug-development/novartis-closes-out-2026-with-another-late-stage-failure-in-immune-thrombocytopenia",
+      "date": "2026-12-21T15:45:15.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "BioPharma Dive",
+      "tier": "industry",
+      "title": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+      "link": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+      "date": "2026-12-21T15:41:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "BioSpace",
+      "tier": "industry",
+      "title": "Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset with up to $2B China deal",
+      "link": "https://www.biospace.com/deals/obesity-latecomer-abbvie-snags-phase-3-glp-1-gip-asset-with-up-to-2b-china-deal",
+      "date": "2026-12-21T15:24:41.000Z",
+      "category": "Clinical trial",
+      "priority": false
     },
     {
       "source": "BioPharma Dive",
@@ -97,30 +304,30 @@
       "priority": false
     },
     {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "5 FDA rejections that made waves across biopharma in 2026",
-      "link": "https://www.biospace.com/fda/5-fda-rejections-that-made-waves-across-biopharma-in-2026",
-      "date": "2026-12-21T05:01:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Manufacturing issues still outpacing clinical concerns in FDA rejections: Report",
-      "link": "https://www.biospace.com/fda/manufacturing-issues-still-outpacing-clinical-concerns-in-fda-rejections-report",
-      "date": "2026-12-21T05:01:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "The five most read stories on investment and drug development trends in 2026",
-      "link": "https://www.biospace.com/drug-development/the-five-most-read-stories-on-investment-and-drug-development-trends-in-2026",
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
       "date": "2026-12-21T05:00:00.000Z",
-      "category": "General",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
+      "date": "2026-12-21T05:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: Philips Issues Correction for Allura and Azurion Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
+      "date": "2026-12-21T05:00:00.000Z",
+      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -180,6 +387,15 @@
     {
       "source": "Pharmacoepidemiology & Drug Safety",
       "tier": "journal",
+      "title": "Bias, Precision, and Confidence Interval Coverage of Regularized Methods for Proxy‐Based Confounding Adjustment: A Plasmode Simulation",
+      "link": "https://doi.org/10.1002/pds.70564",
+      "date": "2026-12-21T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Pharmacoepidemiology & Drug Safety",
+      "tier": "journal",
       "title": "A Machine Learning Model for Predicting Early Hemodynamic Intolerance After Intravenous Amiodarone in Critically Ill Adults: Development and External Validation",
       "link": "https://doi.org/10.1002/pds.70573",
       "date": "2026-12-20T00:00:00.000Z",
@@ -211,15 +427,6 @@
       "link": "https://www.thefdalawblog.com/2026/12/a-cure-for-red-tape-a-new-case-of-washington-gridlock-section-603-of-the-health-care-extenders-and-improvement-act/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=a-cure-for-red-tape-a-new-case-of-washington-gridlock-section-603-of-the-health-care-extenders-and-improvement-act",
       "date": "2026-12-18T18:47:52.000Z",
       "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Now what? Recovery, competition and the biotech roadmap for 2027",
-      "link": "https://www.biospace.com/drug-development/now-what-recovery-competition-and-the-biotech-roadmap-for-2027",
-      "date": "2026-12-18T17:08:10.000Z",
-      "category": "General",
       "priority": false
     },
     {
@@ -259,57 +466,12 @@
       "priority": false
     },
     {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "5 biopharma stocks to watch in 2027",
-      "link": "https://www.biospace.com/business/5-biopharma-stocks-to-watch-in-2027",
-      "date": "2026-12-18T14:54:16.000Z",
-      "category": "Deals / Business",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Zealand suspends long-acting GIP trial for ‘strategic reasons’",
-      "link": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons",
-      "date": "2026-12-18T14:39:06.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
       "source": "FDA",
       "tier": "regulator",
       "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
       "link": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
       "date": "2026-12-18T14:23:07.000Z",
       "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "EyePoint reorganizes again, slashing 59% of workforce",
-      "link": "https://www.biospace.com/biospace-layoff-tracker",
-      "date": "2026-12-18T12:45:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Novo gains FDA clearance for Glemway, the first amylin combo for weight loss",
-      "link": "https://www.biospace.com/fda/novo-gains-fda-clearance-for-glemway-the-first-amylin-combo-for-weight-loss",
-      "date": "2026-12-18T12:24:46.000Z",
-      "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "GSK buys Clement for up to $1.4B to bolster respiratory pipeline",
-      "link": "https://www.biospace.com/business/gsk-buys-clement-for-up-to-1-4b-to-bolster-respiratory-pipeline",
-      "date": "2026-12-18T12:07:44.000Z",
-      "category": "General",
       "priority": false
     },
     {
@@ -333,6 +495,15 @@
     {
       "source": "FDA",
       "tier": "regulator",
+      "title": "Early Alert: B. Braun Medical Inc. Removes Low Volume Bloodlines",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
+      "date": "2026-12-18T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
       "title": "Ventilator Correction: React Health Updates Use Instructions, Inspection Procedures for VOCSN Ventilators",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators",
       "date": "2026-12-18T05:00:00.000Z",
@@ -344,15 +515,6 @@
       "tier": "regulator",
       "title": "Hemodialysis System Correction: Outset Medical Updates Use Instructions for the Tablo Console and the TabloCart with Prefiltration Drawer",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-system-correction-outset-medical-updates-use-instructions-tablo-console-and-tablocart",
-      "date": "2026-12-18T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Early Alert: B. Braun Medical Inc. Removes Low Volume Bloodlines",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
       "date": "2026-12-18T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -421,51 +583,6 @@
       "priority": false
     },
     {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-      "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
-      "date": "2026-12-17T17:13:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
-      "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
-      "date": "2026-12-17T16:04:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "EyePoint restructures again, cutting nearly 60% of workforce",
-      "link": "https://www.biospace.com/job-trends/eyepoint-restructures-again-cutting-nearly-60-of-workforce",
-      "date": "2026-12-17T15:54:10.000Z",
-      "category": "Deals / Business",
-      "priority": false
-    },
-    {
-      "source": "BioSpace",
-      "tier": "industry",
-      "title": "Kidney cancer is ‘gating event’ for Merck, Moderna’s mRNA jab as bladder cancer trial continues",
-      "link": "https://www.biospace.com/drug-development/kidney-cancer-is-gating-event-for-merck-modernas-mrna-jab-as-bladder-cancer-trial-continues",
-      "date": "2026-12-17T15:22:22.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Early Alert: NxStage Medical Updates Use Instructions for NxStage VersiHD",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd",
-      "date": "2026-12-17T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
       "source": "FDA",
       "tier": "regulator",
       "title": "Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps - Letter to Health Care Providers",
@@ -481,6 +598,15 @@
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires",
       "date": "2026-12-17T05:00:00.000Z",
       "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: NxStage Medical Updates Use Instructions for NxStage VersiHD",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd",
+      "date": "2026-12-17T05:00:00.000Z",
+      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -515,24 +641,6 @@
       "tier": "regulator",
       "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
       "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
-      "date": "2026-12-17T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Authorization of Emergency Use of an In Vitro Diagnostic Device in Response to an Outbreak of Mpox; Availability",
-      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25629/authorization-of-emergency-use-of-an-in-vitro-diagnostic-device-in-response-to-an-outbreak-of-mpox",
-      "date": "2026-12-17T00:00:00.000Z",
-      "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Medical Devices; Dental Devices; Classification of the Dental Image Analyzer",
-      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
       "date": "2026-12-17T00:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -583,33 +691,6 @@
       "priority": false
     },
     {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "GSK gains COPD drug in buyout of stealthy startup",
-      "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-      "date": "2026-12-16T21:00:00.000Z",
-      "category": "Deals / Business",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "Alkermes pops on new data for sleep drug",
-      "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-      "date": "2026-12-16T17:14:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "BioPharma Dive",
-      "tier": "industry",
-      "title": "Xenon bounces back with surprise win in depression study",
-      "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
-      "date": "2026-12-16T16:50:00.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
       "source": "EMA",
       "tier": "regulator",
       "title": "María Lamas nominated as new Executive Director of EMA",
@@ -625,24 +706,6 @@
       "link": "https://www.thefdalawblog.com/2026/12/beyond-the-blame-game-lessons-from-fdas-latest-bimo-warning-letter/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=beyond-the-blame-game-lessons-from-fdas-latest-bimo-warning-letter",
       "date": "2026-12-16T03:57:46.000Z",
       "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
-      "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft",
-      "date": "2026-12-16T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators; Guidance for Industry and Food and Drug Administration Staff; Availability",
-      "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved",
-      "date": "2026-12-16T00:00:00.000Z",
-      "category": "Approval",
       "priority": false
     },
     {
@@ -709,47 +772,11 @@
       "priority": false
     },
     {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Early Alert: Edwards Lifesciences Removes ECLIPTIS Left Atrial Appendage Exclusion System",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system",
-      "date": "2026-12-15T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
       "source": "FDA Law Blog",
       "tier": "industry",
       "title": "Blaming the Lawyers? FDA Holds Importer Responsible Despite Claimed Reliance on Counsel",
       "link": "https://www.thefdalawblog.com/2026/12/blaming-the-lawyers-fda-holds-importer-responsible-despite-claimed-reliance-on-counsel/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=blaming-the-lawyers-fda-holds-importer-responsible-despite-claimed-reliance-on-counsel",
       "date": "2026-12-15T02:19:22.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Peripheral and Central Nervous System Drugs Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules",
-      "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
-      "date": "2026-12-15T00:00:00.000Z",
-      "category": "Approval",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
-      "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound",
-      "date": "2026-12-15T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Sam H. Glover: Final Debarment Order",
-      "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25396/sam-h-glover-final-debarment-order",
-      "date": "2026-12-15T00:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -796,15 +823,6 @@
       "link": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
       "date": "2026-12-14T11:00:00.000Z",
       "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "B. Braun Medical Inc. Issues Nationwide Recall of Certain B3 Low Volume Bloodlines Due to Potential Blood Leakage",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
-      "date": "2026-12-14T05:00:00.000Z",
-      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -868,15 +886,6 @@
       "link": "https://doi.org/10.1007/s40264-026-01759-2",
       "date": "2026-12-12T00:00:00.000Z",
       "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-      "link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-      "date": "2026-12-11T22:29:40.000Z",
-      "category": "Approval",
       "priority": false
     },
     {
@@ -1056,15 +1065,6 @@
       "title": "Introduction to Concepts in Artificial Intelligence and Machine Learning for Pharmacoepidemiologists: Agentic AI",
       "link": "https://doi.org/10.1002/pds.70534",
       "date": "2026-12-01T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Pharmacoepidemiology & Drug Safety",
-      "tier": "journal",
-      "title": "Pharmacological Treatment Patterns in Patients With Atopic Dermatitis: A Nationwide Cohort Study",
-      "link": "https://doi.org/10.1002/pds.70550",
-      "date": "2026-11-28T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
     },
