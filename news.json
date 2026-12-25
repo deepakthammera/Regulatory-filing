@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:52:08.769Z",
+  "generated": "2026-12-25T13:44:36.933Z",
   "sources": [
     "FDA",
     "EMA",
@@ -22,7 +22,7 @@
     "Deals / Business",
     "General"
   ],
-  "count": 119,
+  "count": 134,
   "items": [
     {
       "source": "EMA",
@@ -41,6 +41,24 @@
       "date": "2026-11-27T11:00:00.000Z",
       "category": "Safety / PV",
       "priority": true
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Recommendations To Reduce the Risk of Transfusion-Transmitted Malaria; Guidance for Industry; Availability",
+      "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26324/recommendations-to-reduce-the-risk-of-transfusion-transmitted-malaria-guidance-for-industry",
+      "date": "2026-12-25T13:43:53.197Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Pharmacy Compounding Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-Bulk Drug Substances Nominated for Inclusion on the Section 503A Bulk Drug Substances List",
+      "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request",
+      "date": "2026-12-25T13:43:53.197Z",
+      "category": "Approval",
+      "priority": false
     },
     {
       "source": "FDA Law Blog",
@@ -268,6 +286,33 @@
       "priority": false
     },
     {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: Philips Issues Correction for Allura and Azurion Interventional Fluoroscopic X-Ray Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
+      "date": "2026-12-22T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
+      "link": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
+      "date": "2026-12-22T05:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+      "date": "2026-12-22T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
       "source": "BioSpace",
       "tier": "industry",
       "title": "GSK halts enrollment for 5 ADC trials amid safety review",
@@ -430,6 +475,33 @@
       "priority": false
     },
     {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
+      "date": "2026-12-21T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
+      "date": "2026-12-21T05:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: Philips Issues Correction for Allura and Azurion Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
+      "date": "2026-12-21T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
       "source": "Federal Register (FDA)",
       "tier": "regulator",
       "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
@@ -511,6 +583,15 @@
       "priority": false
     },
     {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+      "date": "2026-12-18T22:34:36.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
       "source": "FDA Law Blog",
       "tier": "industry",
       "title": "A Cure for Red Tape, a New Case of Washington Gridlock: Section 603 of the Health Care Extenders and Improvement Act",
@@ -520,11 +601,56 @@
       "priority": false
     },
     {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "date": "2026-12-18T16:47:26.000Z",
+      "category": "Clinical trial",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "date": "2026-12-18T14:23:07.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
       "source": "EMA",
       "tier": "regulator",
       "title": "EMA business hours over holiday period",
       "link": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
       "date": "2026-12-18T11:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: B. Braun Medical Inc. Removes Low Volume Bloodlines",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
+      "date": "2026-12-18T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Hemodialysis System Correction: Outset Medical Updates Use Instructions for the Tablo Console and the TabloCart with Prefiltration Drawer",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-system-correction-outset-medical-updates-use-instructions-tablo-console-and-tablocart",
+      "date": "2026-12-18T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Ventilator Correction: React Health Updates Use Instructions, Inspection Procedures for VOCSN Ventilators",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators",
+      "date": "2026-12-18T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -592,29 +718,38 @@
       "priority": false
     },
     {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps - Letter to Health Care Providers",
+      "link": "http://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
+      "date": "2026-12-17T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires",
+      "date": "2026-12-17T05:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: NxStage Medical Updates Use Instructions for NxStage VersiHD",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd",
+      "date": "2026-12-17T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
       "source": "FDA Law Blog",
       "tier": "industry",
       "title": "Out of Date on Arrival? FDA Issues Draft Stability Guidance, With Alignment to the New ICH Q1 to Follow",
       "link": "https://www.thefdalawblog.com/2026/12/out-of-date-on-arrival-fda-issues-draft-stability-guidance-with-alignment-to-the-new-ich-q1-to-follow/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=out-of-date-on-arrival-fda-issues-draft-stability-guidance-with-alignment-to-the-new-ich-q1-to-follow",
       "date": "2026-12-17T04:30:28.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Medical Devices; Exemptions From Premarket Notification: Class I Devices",
-      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25725/medical-devices-exemptions-from-premarket-notification-class-i-devices",
-      "date": "2026-12-17T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Medical Devices; Exemptions From Premarket Notification: Class II Devices",
-      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25665/medical-devices-exemptions-from-premarket-notification-class-ii-devices",
-      "date": "2026-12-17T00:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
