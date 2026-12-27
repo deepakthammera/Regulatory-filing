@@ -42,6 +42,7 @@ Each area combines reference content, worked examples, interactive decision help
 ## What's new
 
 ### December 2026
+- **PV Updates & News refreshed (27 Dec 2026).** The regulatory radar now reflects December: ICH Prague outcomes (Q1 final, S13 for consultation), MedDRA 30.0 (Mar 2027), PRAC October and November outcomes, the EU pharma package adopted by Parliament, GVP II/IV/VI revisions in progress, FDA's GLP-1 NAION labeling, IMiD REMS changes and the new postmarketing e-reporting draft guidance (comments due 5 Feb 2027). A new section covers Oct–Dec 2026 safety highlights, and the E2B(R3) notes now give the confirmed C.5.4 values (FDA accepts them; EudraVigilance uses 3 until it switches over).
 - **PV Updates & News: GVP Modules III and IX (Rev 2).** New section on the revised EU Good Pharmacovigilance Practices modules: Module III (inspections, in force 10 Sep 2026), which can now reach subcontractors, and Module IX (signal management, in force 26 Nov 2026), which ends continuous EudraVigilance monitoring and standalone signal notifications by MAHs. The regulatory radar and the PV guides (GVP table, signal-management and PSMF notes) were updated to match.
 
 ### November 2026
