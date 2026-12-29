@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T16:36:33.985Z",
+  "generated": "2026-12-29T02:56:12.923Z",
   "sources": [
     "FDA",
     "EMA",
@@ -9,6 +9,7 @@
     "Fierce Pharma",
     "Fierce Biotech",
     "BioPharma Dive",
+    "Pharmaceutical Technology",
     "RAPS",
     "Drug Safety",
     "Pharmacoepidemiology & Drug Safety",
@@ -22,7 +23,7 @@
     "Deals / Business",
     "General"
   ],
-  "count": 132,
+  "count": 142,
   "items": [
     {
       "source": "EMA",
@@ -34,21 +35,12 @@
       "priority": true
     },
     {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
-      "date": "2026-12-28T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
-      "date": "2026-12-28T05:00:00.000Z",
-      "category": "Regulatory / Policy",
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "Incyte Japan wins approval for axatilimab in chronic GVHD",
+      "link": "https://www.pharmaceutical-technology.com/news/incyte-japan-approval-axatilimab-chronic-gvhd/",
+      "date": "2026-12-28T07:32:11.000Z",
+      "category": "Approval",
       "priority": false
     },
     {
@@ -81,6 +73,15 @@
     {
       "source": "Pharmacoepidemiology & Drug Safety",
       "tier": "journal",
+      "title": "Real‐World Use of High‐Cost Medicines for Acromegaly in Brazil's Public Health System: A Nationwide Study Based on Administrative Data",
+      "link": "https://doi.org/10.1002/pds.70580",
+      "date": "2026-12-28T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Pharmacoepidemiology & Drug Safety",
+      "tier": "journal",
       "title": "Patterns of Deprescribing After an Emergency Department Visit due to Gastrointestinal Bleeds Among Concomitant Users of Antithrombotics and Other Medications",
       "link": "https://doi.org/10.1002/pds.70572",
       "date": "2026-12-27T00:00:00.000Z",
@@ -94,6 +95,15 @@
       "link": "https://doi.org/10.1002/pds.70577",
       "date": "2026-12-25T00:00:00.000Z",
       "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "Foresee Pharmaceuticals grants Mitovera global ALDH2 rights in $478m deal",
+      "link": "https://www.pharmaceutical-technology.com/news/foresee-mitovera-aldh2-rights/",
+      "date": "2026-12-24T06:58:16.000Z",
+      "category": "Deals / Business",
       "priority": false
     },
     {
@@ -111,6 +121,15 @@
       "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
       "link": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
       "date": "2026-12-23T16:01:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "UK’s rollercoaster VPAG clawback rate swoops unexpectedly to welcome 0% for 2027",
+      "link": "https://www.pharmaceutical-technology.com/analyst-comment/uk-rollercoaster-vpag-clawback-rate/",
+      "date": "2026-12-23T15:23:24.000Z",
       "category": "Regulatory / Policy",
       "priority": false
     },
@@ -183,6 +202,51 @@
       "title": "2026: Rebounding markets, revolutionary treatments and rare disease controversy",
       "link": "https://www.biospace.com/business/2026-rebounding-markets-revolutionary-treatments-and-rare-disease-controversy",
       "date": "2026-12-23T12:37:43.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "Priority review countdown begins for Moderna and MSD’s personalised cancer vaccine",
+      "link": "https://www.pharmaceutical-technology.com/news/priority-review-countdown-begins-for-moderna-and-msds-personalised-cancer-vaccine/",
+      "date": "2026-12-23T11:40:55.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "Formation Bio signs $397.5m licensing agreement with Medivir",
+      "link": "https://www.pharmaceutical-technology.com/news/formation-bio-licensing-agreement-medivir/",
+      "date": "2026-12-23T10:00:14.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer",
+      "link": "https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval/",
+      "date": "2026-12-23T09:52:34.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "US loses measles elimination status",
+      "link": "https://www.pharmaceutical-technology.com/analyst-comment/us-loses-measles-elimination-status/",
+      "date": "2026-12-23T09:15:32.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "The parallel clinical and consumer markets for GLP-1RAs",
+      "link": "https://www.pharmaceutical-technology.com/features/the-parallel-clinical-and-consumer-markets-for-glp-1ras/",
+      "date": "2026-12-23T08:30:00.000Z",
       "category": "General",
       "priority": false
     },
@@ -277,6 +341,15 @@
       "priority": false
     },
     {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "AstraZeneca licenses RNA asset for up to $440m amid pipeline volatility",
+      "link": "https://www.pharmaceutical-technology.com/news/astrazeneca-licenses-rna-asset-for-up-to-440m-amid-pipeline-volatility/",
+      "date": "2026-12-22T14:22:46.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
       "source": "BioSpace",
       "tier": "industry",
       "title": "AstraZeneca scraps volrustomig—once billed as a $5B opportunity—after Phase 3 setbacks",
@@ -291,6 +364,15 @@
       "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
       "link": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "date": "2026-12-22T12:00:00.000Z",
+      "category": "Deals / Business",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "Salubris and cAMPfield sign $825m licence deal for oral IBD therapy",
+      "link": "https://www.pharmaceutical-technology.com/news/salubris-campfield-825m-ibd-therapy/",
+      "date": "2026-12-22T10:32:19.000Z",
       "category": "Deals / Business",
       "priority": false
     },
@@ -763,6 +845,24 @@
       "priority": false
     },
     {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires",
+      "date": "2026-12-17T05:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: NxStage Medical Updates Use Instructions for NxStage VersiHD",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd",
+      "date": "2026-12-17T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
       "source": "FDA Law Blog",
       "tier": "industry",
       "title": "Out of Date on Arrival? FDA Issues Draft Stability Guidance, With Alignment to the New ICH Q1 to Follow",
@@ -1055,15 +1155,6 @@
       "tier": "journal",
       "title": "Pharmacovigilance in the Emerging EU Pharmaceutical Framework: Towards AI-Enabled Evidence Triangulation",
       "link": "https://doi.org/10.1007/s40264-026-01765-4",
-      "date": "2026-12-09T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Pharmacoepidemiology & Drug Safety",
-      "tier": "journal",
-      "title": "Potential Underestimation of Exposure to Medicinal Products Sold Over‐The‐Counter in Pharmacoepidemiological Studies Using the National Prescribed Drug Register",
-      "link": "https://doi.org/10.1002/pds.70555",
       "date": "2026-12-09T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
