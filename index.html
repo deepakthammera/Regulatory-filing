@@ -3638,6 +3638,15 @@ if(document.readyState === 'loading'){
 /* utils */
 function escapeHtml(s){if(s===undefined||s===null)return '';return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function escapeAttr(s){return escapeHtml(s);}
+// News dates: some sources publish a date with no time, stored as midnight UTC. Format those in
+// UTC, otherwise time zones behind UTC (e.g., the US) would show the day before.
+function fmtFeedDate(d, opts){
+  if(!d) return '';
+  const t = new Date(d);
+  if(isNaN(t)) return '';
+  const dateOnly = /^\d{4}-\d{2}-\d{2}(T00:00:00(\.000)?Z)?$/.test(d);
+  return t.toLocaleDateString(undefined, dateOnly ? Object.assign({ timeZone:'UTC' }, opts) : opts);
+}
 function formatDate(iso){if(!iso)return '—';const d=new Date(iso);if(isNaN(d))return '—';return d.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'});}
 function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(window._tt);window._tt=setTimeout(()=>t.classList.remove('show'),1800);}
 
@@ -14439,7 +14448,7 @@ function renderNewsPreview(){
     BioSpace:{c:'var(--burgundy)'}, RAPS:{c:'var(--teal)'}, ICH:{c:'var(--purple)'}, CIOMS:{c:'var(--forest)'}
   };
   function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-  function fmt(d){ if(!d) return ''; const t=new Date(d); return isNaN(t)?esc(d):t.toLocaleDateString(undefined,{month:'short',day:'numeric'}); }
+  function fmt(d){ return fmtFeedDate(d,{month:'short',day:'numeric'}) || esc(d||''); }
   function shell(inner){
     return '<div style="background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:1.1rem 1.3rem">'
       + '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:0.6rem">'
@@ -14493,7 +14502,7 @@ function renderNews(){
   };
   function srcColor(s){ return (SOURCE_META[s]||{color:'var(--muted)'}).color; }
   function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-  function fmtDate(d){ if(!d) return ''; const t=new Date(d); return isNaN(t)?esc(d):t.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'}); }
+  function fmtDate(d){ return fmtFeedDate(d,{year:'numeric',month:'short',day:'numeric'}) || esc(d||''); }
 
   // UI state (persists while the tab is open)
   const state = { src:'ALL', cat:'ALL', priorityOnly:false, savedOnly:false, q:'' };
@@ -14718,7 +14727,7 @@ document.getElementById('logout-btn').addEventListener('click', () => {
 });
 function wsSetStatus(text){ document.querySelectorAll('.ws-status').forEach(el => { el.textContent = text; }); }
 function wsSafeUrl(u){ return /^https?:\/\//i.test(String(u || '')) ? String(u) : '#'; }
-function wsFmtDate(d){ if(!d) return ''; const t = new Date(d); return isNaN(t) ? '' : t.toLocaleDateString(undefined, { year:'numeric', month:'short', day:'numeric' }); }
+function wsFmtDate(d){ return fmtFeedDate(d, { year:'numeric', month:'short', day:'numeric' }); }
 function wsFmtDateTime(d){ if(!d) return ''; const t = new Date(d); return isNaN(t) ? '' : t.toLocaleString(undefined, { year:'numeric', month:'short', day:'numeric', hour:'2-digit', minute:'2-digit' }); }
 
 /* ---------- Bookmarks ---------- */
