@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T02:56:12.923Z",
+  "generated": "2026-12-29T14:59:45.754Z",
   "sources": [
     "FDA",
     "EMA",
@@ -37,6 +37,15 @@
     {
       "source": "Pharmaceutical Technology",
       "tier": "industry",
+      "title": "Eisai and Biogen roll out Leqembi in China",
+      "link": "https://www.pharmaceutical-technology.com/news/eisai-biogen-leqembi-china/",
+      "date": "2026-12-29T06:45:01.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
       "title": "Incyte Japan wins approval for axatilimab in chronic GVHD",
       "link": "https://www.pharmaceutical-technology.com/news/incyte-japan-approval-axatilimab-chronic-gvhd/",
       "date": "2026-12-28T07:32:11.000Z",
@@ -68,6 +77,15 @@
       "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request",
       "date": "2026-12-28T00:00:00.000Z",
       "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "Pharmacoepidemiology & Drug Safety",
+      "tier": "journal",
+      "title": "Association of Non‐Steroid Anti‐Inflammatory Drugs With the Risk of Acute Exacerbation of Congestive Heart Failure and Effect Modification by Physician Characteristics",
+      "link": "https://doi.org/10.1002/pds.70551",
+      "date": "2026-12-28T00:00:00.000Z",
+      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -364,15 +382,6 @@
       "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
       "link": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "date": "2026-12-22T12:00:00.000Z",
-      "category": "Deals / Business",
-      "priority": false
-    },
-    {
-      "source": "Pharmaceutical Technology",
-      "tier": "industry",
-      "title": "Salubris and cAMPfield sign $825m licence deal for oral IBD therapy",
-      "link": "https://www.pharmaceutical-technology.com/news/salubris-campfield-825m-ibd-therapy/",
-      "date": "2026-12-22T10:32:19.000Z",
       "category": "Deals / Business",
       "priority": false
     },
@@ -1137,15 +1146,6 @@
       "tier": "journal",
       "title": "The Importance of Drug Safety Surveillance in Changing Treatment Landscapes: SGLT2 Inhibitors in Type 2 Diabetes Mellitus",
       "link": "https://doi.org/10.1007/s40264-026-01766-3",
-      "date": "2026-12-11T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Pharmacoepidemiology & Drug Safety",
-      "tier": "journal",
-      "title": "Trends in Utilization and Persistence on Adjuvant Hormonal Therapy for Nonmetastatic Breast Cancer in UK Primary Care, 2004–2023",
-      "link": "https://doi.org/10.1002/pds.70563",
       "date": "2026-12-11T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
