@@ -1465,6 +1465,7 @@
    MY SPACE — news bookmarks and notes
    ============================================================ */
 .news-item{position:relative}
+.news-sort{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:0.35rem 0.5rem;cursor:pointer}
 .news-bm{position:absolute;top:0.55rem;right:0.6rem;width:2rem;height:2rem;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--muted);font-size:1rem;line-height:1;cursor:pointer;padding:0}
 .news-bm:hover{border-color:var(--burgundy);color:var(--burgundy)}
 .news-bm[aria-pressed="true"]{background:var(--burgundy);border-color:var(--burgundy);color:#fff}
@@ -3640,12 +3641,21 @@ function escapeHtml(s){if(s===undefined||s===null)return '';return String(s).rep
 function escapeAttr(s){return escapeHtml(s);}
 // News dates: some sources publish a date with no time, stored as midnight UTC. Format those in
 // UTC, otherwise time zones behind UTC (e.g., the US) would show the day before.
+const FEED_DATE_ONLY = /^\d{4}-\d{2}-\d{2}(T00:00:00(\.000)?Z)?$/;
 function fmtFeedDate(d, opts){
   if(!d) return '';
   const t = new Date(d);
   if(isNaN(t)) return '';
-  const dateOnly = /^\d{4}-\d{2}-\d{2}(T00:00:00(\.000)?Z)?$/.test(d);
+  const dateOnly = FEED_DATE_ONLY.test(d);
   return t.toLocaleDateString(undefined, dateOnly ? Object.assign({ timeZone:'UTC' }, opts) : opts);
+}
+// The day a news item is shown under, as a sortable number (yyyymmdd); 0 if it has no usable date.
+function feedDay(d){
+  const t = new Date(d || '');
+  if(isNaN(t)) return 0;
+  return FEED_DATE_ONLY.test(d)
+    ? t.getUTCFullYear()*10000 + (t.getUTCMonth()+1)*100 + t.getUTCDate()
+    : t.getFullYear()*10000 + (t.getMonth()+1)*100 + t.getDate();
 }
 function formatDate(iso){if(!iso)return '—';const d=new Date(iso);if(isNaN(d))return '—';return d.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'});}
 function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(window._tt);window._tt=setTimeout(()=>t.classList.remove('show'),1800);}
@@ -14530,6 +14540,27 @@ function renderNews(){
       + '</a></div>';
   }
 
+  // Sort order, remembered on this device
+  const SORT_KEY = 'rt-news-sort';
+  const SORTS = { priority:'Priority first', newest:'Latest first', oldest:'Oldest first' };
+  function getSort(){ try { const v = localStorage.getItem(SORT_KEY); return SORTS[v] ? v : 'priority'; } catch(e){ return 'priority'; } }
+  state.sort = getSort();
+  // Compares by the day shown on the card, then by time; undated items always go last.
+  function compareItems(a,b){
+    if(state.sort==='priority' && !!a.priority!==!!b.priority) return a.priority?-1:1;
+    const da = feedDay(a.date), db = feedDay(b.date);
+    if(!da || !db) return (da?0:1)-(db?0:1);
+    const newestFirst = (db-da) || (new Date(b.date)-new Date(a.date));
+    return state.sort==='oldest' ? -newestFirst : newestFirst;
+  }
+  function applySort(){
+    const list = document.getElementById('news-list');
+    if(!list) return;
+    ALL.sort(compareItems);
+    const cards = new Map(Array.from(list.children).map(n=>[n.dataset.link, n]));
+    ALL.forEach(it=>{ const n = cards.get(it.link||''); if(n) list.appendChild(n); });
+  }
+
   function applyFilters(){
     const list = document.getElementById('news-list');
     if(!list) return;
@@ -14553,8 +14584,7 @@ function renderNews(){
 
   function build(data){
     ALL = (data && Array.isArray(data.items)) ? data.items.slice() : [];
-    // priority first, then newest
-    ALL.sort((a,b)=>{ if(!!a.priority!==!!b.priority) return a.priority?-1:1; return new Date(b.date||0)-new Date(a.date||0); });
+    ALL.sort(compareItems);
     const generated = data && data.generated ? fmtDate(data.generated) : '';
     const presentSources = Array.from(new Set(ALL.map(i=>i.source)));
     const presentCats = Array.from(new Set(ALL.map(i=>i.category||'General')));
@@ -14577,6 +14607,8 @@ function renderNews(){
     html += '<label style="display:flex;gap:0.45rem;align-items:center;font-size:0.85rem;color:var(--ink);cursor:pointer"><input type="checkbox" id="news-prio-only" style="cursor:pointer"> Show priority only ('+prioCount+')</label>';
     html += '<label style="display:flex;gap:0.45rem;align-items:center;font-size:0.85rem;color:var(--ink);cursor:pointer"><input type="checkbox" id="news-saved-only" style="cursor:pointer"> Show bookmarked only (<span id="news-saved-count">'+ALL.filter(i=>isBookmarked(i.link)).length+'</span>)</label>';
     html += '</span>';
+    html += '<label style="display:flex;gap:0.5rem;align-items:center;font-size:0.85rem;color:var(--ink)">Sort by <select id="news-sort" class="news-sort">'
+      + Object.keys(SORTS).map(k=>'<option value="'+k+'"'+(k===state.sort?' selected':'')+'>'+SORTS[k]+'</option>').join('') + '</select></label>';
     html += '<span id="news-count" style="font-size:0.8rem;color:var(--muted)">'+ALL.length+' of '+ALL.length+' headlines shown</span>';
     html += '</div>';
 
@@ -14607,6 +14639,8 @@ function renderNews(){
   function wire(){
     const s = document.getElementById('news-search');
     if(s){ s.addEventListener('input', ()=>{ state.q = s.value; applyFilters(); }); }
+    const so = document.getElementById('news-sort');
+    if(so){ so.addEventListener('change', ()=>{ state.sort = so.value; try { localStorage.setItem(SORT_KEY, so.value); } catch(e){} applySort(); }); }
     const p = document.getElementById('news-prio-only');
     if(p){ p.addEventListener('change', ()=>{ state.priorityOnly = p.checked; applyFilters(); }); }
     const sv = document.getElementById('news-saved-only');
