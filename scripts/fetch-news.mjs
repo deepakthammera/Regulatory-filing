@@ -6,7 +6,7 @@
 //
 // Runs on Node 20+ / 24 (global fetch available). No external npm dependencies.
 
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 
 // --- Sources -------------------------------------------------------------
 // Each source lists one or more feed URLs. If one URL fails, the others still run.
@@ -69,6 +69,8 @@ const SOURCES = [
     "https://www.biospace.com/deals.rss",
     "https://www.biospace.com/drug-delivery.rss"
   ]},
+  // Both Fierce sites have refused automated requests (HTTP 403) on and off since late Nov 2026.
+  // Kept so they return by themselves; Pharmaceutical Technology covers similar ground meanwhile.
   { source: "Fierce Pharma", tier: "industry", feeds: [
     "https://www.fiercepharma.com/rss/xml"
   ]},
@@ -78,6 +80,9 @@ const SOURCES = [
   { source: "BioPharma Dive", tier: "industry", feeds: [
     "https://www.biopharmadive.com/feeds/news/",
     "https://www.biopharmadive.com/feeds/news"
+  ]},
+  { source: "Pharmaceutical Technology", tier: "industry", feeds: [
+    "https://www.pharmaceutical-technology.com/feed/"
   ]},
   { source: "RAPS", tier: "industry", feeds: [
     "https://fetchrss.com/feed/1w2Af33Ym6mQ1wCHDT7rBDVj.rss"
@@ -100,6 +105,10 @@ const MAX_PER_SOURCE = 15;
 const MAX_TOTAL = 200;
 const MAX_AGE_DAYS = 150;
 const TIMEOUT_MS = 20000;
+const RETRY_DELAY_MS = 5000;
+// When every feed of a source fails, its headlines from the previous news.json are kept
+// for this many days after publication, so a short outage does not empty the source.
+const CARRY_OVER_DAYS = 14;
 
 // --- Prioritization -------------------------------------------------------
 // Priority = genuine safety / urgent signals (kept deliberately narrow so it stays useful).
@@ -233,7 +242,18 @@ function parseFederalRegister(text) {
     .filter((it) => it.title && it.link);
 }
 
+// One retry for temporary problems (timeout, network error, HTTP 429/5xx). A refusal such as
+// HTTP 403 is not retried: the site does not want this request.
 async function fetchText(url) {
+  try { return await fetchOnce(url); }
+  catch (e) {
+    if (e.status && e.status !== 429 && e.status < 500) throw e;
+    await new Promise((r) => setTimeout(r, RETRY_DELAY_MS));
+    return fetchOnce(url);
+  }
+}
+
+async function fetchOnce(url) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
   try {
@@ -245,7 +265,7 @@ async function fetchText(url) {
         "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, application/json, */*"
       }
     });
-    if (!res.ok) throw new Error("HTTP " + res.status);
+    if (!res.ok) throw Object.assign(new Error("HTTP " + res.status), { status: res.status });
     return await res.text();
   } finally { clearTimeout(t); }
 }
@@ -274,14 +294,24 @@ function tooOld(iso) {
   return Date.now() - new Date(iso).getTime() > MAX_AGE_DAYS * 24 * 60 * 60 * 1000;
 }
 
+// Headlines from the news.json being replaced (empty if there is none or it is unreadable).
+function previousItems() {
+  try { return JSON.parse(readFileSync("news.json", "utf8")).items || []; } catch (e) { return []; }
+}
+
 async function run() {
+  const previous = previousItems();
+  let anyReached = false;
   const all = [];
   const summary = [];
   for (const src of SOURCES) {
     let collected = [];
+    let reached = false;
+    let lastError = "";
     for (const url of src.feeds) {
       try {
         const text = await fetchText(url);
+        reached = anyReached = true;
         const parsed = (src.type === "crossref" ? parseCrossref(text)
           : src.type === "federalregister" ? parseFederalRegister(text)
           : parseItems(text)).filter((it) => !src.exclude || !src.exclude.test(it.title));
@@ -304,8 +334,16 @@ async function run() {
             + (tags.length ? "; item tags: " + tags.join(", ") : ""));
         }
       } catch (e) {
+        lastError = e.message;
         console.warn("[" + src.source + "] FAILED " + url + ": " + e.message);
       }
+    }
+    if (!reached) {
+      const cutoff = Date.now() - CARRY_OVER_DAYS * 24 * 60 * 60 * 1000;
+      collected = previous.filter((it) => it.source === src.source && it.date && new Date(it.date).getTime() >= cutoff);
+      // "::warning::" shows up as an annotation on the GitHub Actions run page.
+      console.log("::warning::News source unavailable: " + src.source + " (" + lastError + "). Kept "
+        + collected.length + " earlier headline(s).");
     }
     const seen = new Set();
     collected = collected
@@ -337,7 +375,7 @@ async function run() {
 
   console.log("Per-source kept: " + summary.join(", "));
 
-  if (items.length === 0) {
+  if (!anyReached || items.length === 0) {
     console.error("No items fetched from any source. Leaving existing news.json unchanged.");
     process.exit(1);
   }

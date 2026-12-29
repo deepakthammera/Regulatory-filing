@@ -42,6 +42,7 @@ Each area combines reference content, worked examples, interactive decision help
 ## What's new
 
 ### December 2026
+- **News feed fixes (29 Dec 2026).** Items published with a date but no time (RAPS, Federal Register, journals) no longer show one day early in US time zones. If a source is unavailable, its recent headlines are kept for up to 14 days instead of disappearing. Added **Pharmaceutical Technology**, because Fierce Pharma and Fierce Biotech have been refusing automated requests since 9 Dec 2026.
 - **PV Updates & News refreshed (27 Dec 2026).** The regulatory radar now reflects December: ICH Prague outcomes (Q1 final, S13 for consultation), MedDRA 30.0 (Mar 2027), PRAC October and November outcomes, the EU pharma package adopted by Parliament, GVP II/IV/VI revisions in progress, FDA's GLP-1 NAION labeling, IMiD REMS changes and the new postmarketing e-reporting draft guidance (comments due 5 Feb 2027). A new section covers Oct–Dec 2026 safety highlights, and the E2B(R3) notes now give the confirmed C.5.4 values (FDA accepts them; EudraVigilance uses 3 until it switches over).
 - **PV Updates & News: GVP Modules III and IX (Rev 2).** New section on the revised EU Good Pharmacovigilance Practices modules: Module III (inspections, in force 10 Sep 2026), which can now reach subcontractors, and Module IX (signal management, in force 26 Nov 2026), which ends continuous EudraVigilance monitoring and standalone signal notifications by MAHs. The regulatory radar and the PV guides (GVP table, signal-management and PSMF notes) were updated to match.
 
@@ -267,7 +268,7 @@ Content is written in original wording and summarises publicly available regulat
 - **CIOMS Working Group XIV** — guiding principles for AI in pharmacovigilance (open-access source, summarised with citation).
 - **WHO-UMC** — global pharmacovigilance and VigiBase context.
 - **Regulator safety communications** (PV Updates & News page): FDA Drug Safety Communications, EMA PRAC meeting highlights, and MedDRA MSSO release notes, each linked from the relevant update.
-- **Daily news feed**: headlines, dates and links only (no article text) from FDA, EMA, the Federal Register (FDA documents, via its public API), FDA Law Blog, BioSpace, Fierce Pharma, Fierce Biotech, BioPharma Dive, RAPS, and the journals *Drug Safety*, *Pharmacoepidemiology and Drug Safety* and *Therapeutic Advances in Drug Safety* (article metadata via the Crossref API).
+- **Daily news feed**: headlines, dates and links only (no article text) from FDA, EMA, the Federal Register (FDA documents, via its public API), FDA Law Blog, BioSpace, Fierce Pharma, Fierce Biotech, BioPharma Dive, Pharmaceutical Technology, RAPS, and the journals *Drug Safety*, *Pharmacoepidemiology and Drug Safety* and *Therapeutic Advances in Drug Safety* (article metadata via the Crossref API).
 
 Where a section draws on a specific publication, the citation is shown inline within that section. Trademarks and guideline names belong to their respective owners. This project claims no endorsement by any of these bodies.
 
