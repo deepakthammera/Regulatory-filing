@@ -3,7 +3,7 @@
 Your app has a **News & Updates** section (top of the sidebar) with two entries:
 
 - **★ PV Updates & News** (Latest): a curated, hand-written page explaining new guidelines (e.g., ICH E2D(R1), MedDRA releases) and regulator safety actions. It is static content in `index.html` (the `view-pvupdates` section) and is **not** touched by the daily job.
-- **◆ Regulatory & PV News** (Daily Feed): headlines from **regulators** (FDA MedWatch safety alerts and press releases, EMA news, and FDA documents published in the **Federal Register**), **expert commentary** (FDA Law Blog), **industry news** (BioSpace, Fierce Pharma, Fierce Biotech, BioPharma Dive, RAPS Regulatory Focus) and new articles in the pharmacovigilance journals ***Drug Safety***, ***Pharmacoepidemiology and Drug Safety*** and ***Therapeutic Advances in Drug Safety*** (via the Crossref API), refreshed automatically every day. It shows only headlines, source, date, and a link to each original article.
+- **◆ Regulatory & PV News** (Daily Feed): headlines from **regulators** (FDA MedWatch safety alerts and press releases, EMA news, and FDA documents published in the **Federal Register**), **expert commentary** (FDA Law Blog), **industry news** (BioSpace, Fierce Pharma, Fierce Biotech, BioPharma Dive, Pharmaceutical Technology, RAPS Regulatory Focus) and new articles in the pharmacovigilance journals ***Drug Safety***, ***Pharmacoepidemiology and Drug Safety*** and ***Therapeutic Advances in Drug Safety*** (via the Crossref API), refreshed automatically every day. It shows only headlines, source, date, and a link to each original article.
 
 This document covers the daily feed.
 
@@ -40,6 +40,7 @@ That's it. After the run finishes, open your site's **Regulatory & PV News** sec
 - The workflow runs **every day at 06:17 UTC** (`cron: "17 6 * * *"`). Change that line in the workflow if you want a different time; GitHub may start scheduled runs some minutes late, and runs at the top of the hour are delayed most.
 - A commit (`chore: daily news update (YYYY-MM-DD)`) is made only when `news.json` actually changed, so there is at most one commit per day.
 - It fetches each source's feed, keeps the newest items (headline + date + link only; up to 15 per source and 200 in total), de-duplicates, drops items older than ~150 days, tags each item with a category (e.g., Safety / PV, Approval) and a ⚑ priority flag for urgent safety news (not applied to journal articles, Federal Register notices, or recalls; recalls still appear under Safety / PV), and writes `news.json`. Items with a future date are shown with the run date instead.
+- If **one** source fails (all of its feed URLs), its headlines from the previous run are kept for up to 14 days after publication, and the run page in the Actions tab shows a "News source unavailable" warning. Fierce Pharma and Fierce Biotech have refused automated requests (HTTP 403) since 9 Dec 2026; they come back by themselves if the sites allow the request again.
 - If **every** source fails on a given run, the script exits without overwriting your existing `news.json`, so the page never goes blank.
 
 ## Good to know

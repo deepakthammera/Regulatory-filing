@@ -69,6 +69,8 @@ const SOURCES = [
     "https://www.biospace.com/deals.rss",
     "https://www.biospace.com/drug-delivery.rss"
   ]},
+  // Both Fierce sites have refused automated requests (HTTP 403) on and off since late Nov 2026.
+  // Kept so they return by themselves; Pharmaceutical Technology covers similar ground meanwhile.
   { source: "Fierce Pharma", tier: "industry", feeds: [
     "https://www.fiercepharma.com/rss/xml"
   ]},
@@ -78,6 +80,9 @@ const SOURCES = [
   { source: "BioPharma Dive", tier: "industry", feeds: [
     "https://www.biopharmadive.com/feeds/news/",
     "https://www.biopharmadive.com/feeds/news"
+  ]},
+  { source: "Pharmaceutical Technology", tier: "industry", feeds: [
+    "https://www.pharmaceutical-technology.com/feed/"
   ]},
   { source: "RAPS", tier: "industry", feeds: [
     "https://fetchrss.com/feed/1w2Af33Ym6mQ1wCHDT7rBDVj.rss"
