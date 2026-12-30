@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T14:59:45.754Z",
+  "generated": "2026-12-30T14:17:56.645Z",
   "sources": [
     "FDA",
     "EMA",
@@ -37,10 +37,46 @@
     {
       "source": "Pharmaceutical Technology",
       "tier": "industry",
+      "title": "FDA accepts Samsung Bioepis’ SB27 BLA for review",
+      "link": "https://www.pharmaceutical-technology.com/news/fda-samsung-bioepis-sb27-bla/",
+      "date": "2026-12-30T08:23:25.000Z",
+      "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
       "title": "Eisai and Biogen roll out Leqembi in China",
       "link": "https://www.pharmaceutical-technology.com/news/eisai-biogen-leqembi-china/",
       "date": "2026-12-29T06:45:01.000Z",
       "category": "General",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: Boston Scientific Removes WATCHMAN FLX Left Atrial Appendage Closure Device with Delivery System",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery",
+      "date": "2026-12-29T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used To Diagnose or Treat Food Allergy; Draft Guidance for Industry; Availability",
+      "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to",
+      "date": "2026-12-29T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Pharmacoepidemiology & Drug Safety",
+      "tier": "journal",
+      "title": "A Bayesian Network Meta‐Analysis on Treatment‐Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration",
+      "link": "https://doi.org/10.1002/pds.70579",
+      "date": "2026-12-29T00:00:00.000Z",
+      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -50,6 +86,24 @@
       "link": "https://www.pharmaceutical-technology.com/news/incyte-japan-approval-axatilimab-chronic-gvhd/",
       "date": "2026-12-28T07:32:11.000Z",
       "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
+      "date": "2026-12-28T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
+      "date": "2026-12-28T05:00:00.000Z",
+      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -359,15 +413,6 @@
       "priority": false
     },
     {
-      "source": "Pharmaceutical Technology",
-      "tier": "industry",
-      "title": "AstraZeneca licenses RNA asset for up to $440m amid pipeline volatility",
-      "link": "https://www.pharmaceutical-technology.com/news/astrazeneca-licenses-rna-asset-for-up-to-440m-amid-pipeline-volatility/",
-      "date": "2026-12-22T14:22:46.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
       "source": "BioSpace",
       "tier": "industry",
       "title": "AstraZeneca scraps volrustomig—once billed as a $5B opportunity—after Phase 3 setbacks",
@@ -665,15 +710,6 @@
       "priority": false
     },
     {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Rhodes Pharmaceuticals LLC, et al.; Withdrawal of Approval of 23 Abbreviated New Drug Applications",
-      "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25932/rhodes-pharmaceuticals-llc-et-al-withdrawal-of-approval-of-23-abbreviated-new-drug-applications",
-      "date": "2026-12-21T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
       "source": "Drug Safety",
       "tier": "journal",
       "title": "Reporting of Adverse Events Associated with the Use of Cannabis-Based Products in People Living with Cancer: Key Stakeholder Perspectives",
@@ -845,33 +881,6 @@
       "priority": false
     },
     {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps - Letter to Health Care Providers",
-      "link": "http://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
-      "date": "2026-12-17T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires",
-      "date": "2026-12-17T05:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Early Alert: NxStage Medical Updates Use Instructions for NxStage VersiHD",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd",
-      "date": "2026-12-17T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
       "source": "FDA Law Blog",
       "tier": "industry",
       "title": "Out of Date on Arrival? FDA Issues Draft Stability Guidance, With Alignment to the New ICH Q1 to Follow",
@@ -1011,15 +1020,6 @@
       "tier": "journal",
       "title": "The Perceptions of Healthcare Staff and Hospital In-Patients on the Management of Patients’ Reported Histories of Adverse Drug Reactions: An Exploratory Qualitative Study",
       "link": "https://doi.org/10.1007/s40264-026-01767-2",
-      "date": "2026-12-15T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Pharmacoepidemiology & Drug Safety",
-      "tier": "journal",
-      "title": "Real‐World Data Source: FluVE Datahub, Data Repository and Meta‐Analyses on Influenza Vaccine Effectiveness Across Regions, Influenza Seasons, and Outcomes",
-      "link": "https://doi.org/10.1002/pds.70556",
       "date": "2026-12-15T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
