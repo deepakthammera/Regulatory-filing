@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T14:17:56.645Z",
+  "generated": "2026-12-31T14:30:05.921Z",
   "sources": [
     "FDA",
     "EMA",
@@ -35,12 +35,57 @@
       "priority": true
     },
     {
+      "source": "Federal Register (FDA)",
+      "tier": "regulator",
+      "title": "Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence; Request for Information; Extension of Comment Period",
+      "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26620/patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and",
+      "date": "2026-12-31T00:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Pharmaceutical Technology",
+      "tier": "industry",
+      "title": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute",
+      "link": "https://www.pharmaceutical-technology.com/news/moderna-secures-1-3bn-reprieve-in-covid-vaccine-patent-dispute/",
+      "date": "2026-12-30T15:18:19.000Z",
+      "category": "General",
+      "priority": false
+    },
+    {
       "source": "Pharmaceutical Technology",
       "tier": "industry",
       "title": "FDA accepts Samsung Bioepis’ SB27 BLA for review",
       "link": "https://www.pharmaceutical-technology.com/news/fda-samsung-bioepis-sb27-bla/",
       "date": "2026-12-30T08:23:25.000Z",
       "category": "Approval",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+      "date": "2026-12-30T05:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+      "date": "2026-12-30T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "Pharmacoepidemiology & Drug Safety",
+      "tier": "journal",
+      "title": "Prescribed Proton Pump Inhibitors Dispensed During Pregnancy in France: A 14‐Year Nationwide Cohort Study Based on the EPI ‐ MERES Register",
+      "link": "https://doi.org/10.1002/pds.70584",
+      "date": "2026-12-30T00:00:00.000Z",
+      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -307,15 +352,6 @@
     {
       "source": "Pharmaceutical Technology",
       "tier": "industry",
-      "title": "US loses measles elimination status",
-      "link": "https://www.pharmaceutical-technology.com/analyst-comment/us-loses-measles-elimination-status/",
-      "date": "2026-12-23T09:15:32.000Z",
-      "category": "General",
-      "priority": false
-    },
-    {
-      "source": "Pharmaceutical Technology",
-      "tier": "industry",
       "title": "The parallel clinical and consumer markets for GLP-1RAs",
       "link": "https://www.pharmaceutical-technology.com/features/the-parallel-clinical-and-consumer-markets-for-glp-1ras/",
       "date": "2026-12-23T08:30:00.000Z",
@@ -469,19 +505,19 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
-      "link": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
+      "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
       "date": "2026-12-22T05:00:00.000Z",
-      "category": "Safety / PV",
+      "category": "Regulatory / Policy",
       "priority": false
     },
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+      "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
+      "link": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
       "date": "2026-12-22T05:00:00.000Z",
-      "category": "Regulatory / Policy",
+      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -649,19 +685,19 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
+      "title": "Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
       "date": "2026-12-21T05:00:00.000Z",
-      "category": "Regulatory / Policy",
+      "category": "Safety / PV",
       "priority": false
     },
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
+      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
       "date": "2026-12-21T05:00:00.000Z",
-      "category": "Safety / PV",
+      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -696,15 +732,6 @@
       "tier": "regulator",
       "title": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
       "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25936/recommendations-to-reduce-the-risk-of-transmission-of-mycobacterium-tuberculosis-mtb-by-human-cells",
-      "date": "2026-12-21T00:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "Federal Register (FDA)",
-      "tier": "regulator",
-      "title": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
-      "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human",
       "date": "2026-12-21T00:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -793,26 +820,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: B. Braun Medical Inc. Removes Low Volume Bloodlines",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
-      "date": "2026-12-18T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
       "title": "Hemodialysis System Correction: Outset Medical Updates Use Instructions for the Tablo Console and the TabloCart with Prefiltration Drawer",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-system-correction-outset-medical-updates-use-instructions-tablo-console-and-tablocart",
-      "date": "2026-12-18T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
-      "title": "Ventilator Correction: React Health Updates Use Instructions, Inspection Procedures for VOCSN Ventilators",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators",
       "date": "2026-12-18T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -949,15 +958,6 @@
       "title": "Beyond the Blame Game: Lessons from FDA’s Latest BIMO Warning Letter",
       "link": "https://www.thefdalawblog.com/2026/12/beyond-the-blame-game-lessons-from-fdas-latest-bimo-warning-letter/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=beyond-the-blame-game-lessons-from-fdas-latest-bimo-warning-letter",
       "date": "2026-12-16T03:57:46.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Pharmacoepidemiology & Drug Safety",
-      "tier": "journal",
-      "title": "Impact of EU Risk Minimisation Measures Related to Meningioma on Predominantly Low‐Dose Nomegestrol Acetate and Chlormadinone Acetate: A Multinational DARWIN EU Study",
-      "link": "https://doi.org/10.1002/pds.70533",
-      "date": "2026-12-16T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
     },
