@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:56:28.666Z",
+  "generated": "2027-01-02T13:41:36.857Z",
   "sources": [
     "FDA",
     "EMA",
@@ -35,6 +35,15 @@
       "priority": true
     },
     {
+      "source": "Pharmacoepidemiology & Drug Safety",
+      "tier": "journal",
+      "title": "Antidepressant Use and Risk of Dementia Among Individuals With Depression: Target Trial Emulation Using Real‐World Data in China",
+      "link": "https://doi.org/10.1002/pds.70574",
+      "date": "2027-01-02T00:00:00.000Z",
+      "category": "Safety / PV",
+      "priority": false
+    },
+    {
       "source": "Federal Register (FDA)",
       "tier": "regulator",
       "title": "Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence; Request for Information; Extension of Comment Period",
@@ -64,19 +73,19 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+      "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
       "date": "2026-12-30T05:00:00.000Z",
-      "category": "Regulatory / Policy",
+      "category": "Safety / PV",
       "priority": false
     },
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+      "title": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
       "date": "2026-12-30T05:00:00.000Z",
-      "category": "Safety / PV",
+      "category": "Regulatory / Policy",
       "priority": false
     },
     {
@@ -136,8 +145,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
+      "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
       "date": "2026-12-28T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -145,8 +154,8 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
+      "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
       "date": "2026-12-28T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -496,15 +505,6 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
-      "link": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
-      "date": "2026-12-22T05:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
       "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
       "date": "2026-12-22T05:00:00.000Z",
@@ -518,6 +518,15 @@
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
       "date": "2026-12-22T05:00:00.000Z",
       "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
+      "link": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
+      "date": "2026-12-22T05:00:00.000Z",
+      "category": "Safety / PV",
       "priority": false
     },
     {
@@ -685,15 +694,6 @@
     {
       "source": "FDA",
       "tier": "regulator",
-      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
-      "date": "2026-12-21T05:00:00.000Z",
-      "category": "Regulatory / Policy",
-      "priority": false
-    },
-    {
-      "source": "FDA",
-      "tier": "regulator",
       "title": "Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）",
       "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
       "date": "2026-12-21T05:00:00.000Z",
@@ -705,6 +705,15 @@
       "tier": "regulator",
       "title": "Early Alert: Philips Issues Correction for Allura and Azurion Systems",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
+      "date": "2026-12-21T05:00:00.000Z",
+      "category": "Regulatory / Policy",
+      "priority": false
+    },
+    {
+      "source": "FDA",
+      "tier": "regulator",
+      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
       "date": "2026-12-21T05:00:00.000Z",
       "category": "Regulatory / Policy",
       "priority": false
@@ -876,15 +885,6 @@
       "tier": "journal",
       "title": "A Pragmatic Approach to Effectiveness Evaluation of Direct Healthcare Professional Communications to Support Additional Risk Minimization Measures Using the Japanese Nationwide Claims Database",
       "link": "https://doi.org/10.1002/pds.70566",
-      "date": "2026-12-18T00:00:00.000Z",
-      "category": "Safety / PV",
-      "priority": false
-    },
-    {
-      "source": "Pharmacoepidemiology & Drug Safety",
-      "tier": "journal",
-      "title": "Historical Use of Sodium–Glucose Cotransporter 2 Inhibitors in United States Adults Retrospectively Mapped to 2024 Kidney‐Protection Guidance",
-      "link": "https://doi.org/10.1002/pds.70567",
       "date": "2026-12-18T00:00:00.000Z",
       "category": "Safety / PV",
       "priority": false
